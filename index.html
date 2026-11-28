@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AARS TECH TREE — 병목 진화 및 신규 수혜 기업 추적 대시보드</title>
+  <style>
+    :root {
+      --bg-base: #070b14;
+      --bg-panel: #0f1626;
+      --bg-card: #151f34;
+      --bg-card-hover: #1c2942;
+      --bg-highlight: rgba(16, 185, 129, 0.07);
+      --bg-leader: rgba(30, 41, 59, 0.65);
+      --border: #23324f;
+      --border-accent: #3b82f6;
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
+      --cyan: #38bdf8;
+      --blue: #3b82f6;
+      --green: #10b981;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+      --purple: #a855f7;
+      --font: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Malgun Gothic', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font);
+      line-height: 1.55;
+      min-height: 100vh;
+      padding: 20px 24px 40px;
+    }
+
+    .app-shell {
+      max-width: 1560px;
+      margin: 0 auto;
+    }
+
+    /* Top Header Bar */
+    .top-header {
+      background: linear-gradient(135deg, #0f172a 0%, #16223b 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .brand-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-pill-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-badge {
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid var(--cyan);
+      color: var(--cyan);
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+
+    .isolation-badge {
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid var(--green);
+      color: #34d399;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .brand-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .receipt-box {
+      background: rgba(7, 11, 20, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      text-align: right;
+    }
+
+    .receipt-box strong {
+      color: var(--cyan);
+    }
+
+    /* 9 Category Tabs */
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .cat-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: rgba(15, 22, 38, 0.8);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      user-select: none;
+    }
+
+    .cat-tab.active {
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.25), rgba(56, 189, 248, 0.15));
+      border-color: var(--cyan);
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
+    }
+
+    .cat-tab.disabled {
+      opacity: 0.52;
+      cursor: not-allowed;
+      background: rgba(15, 22, 38, 0.45);
+    }
+
+    .cat-state-badge {
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .cat-state-on {
+      background: var(--green);
+      color: #051b11;
+    }
+
+    .cat-state-off {
+      background: #1e293b;
+      color: var(--text-muted);
+      border: 1px solid #334155;
+    }
+
+    /* Top Summary KPIs + Filter Controls */
+    .kpi-filter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(150px, 1fr));
+      gap: 12px;
+      flex: 1;
+    }
+
+    .kpi-card {
+      background: rgba(11, 17, 30, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .kpi-card.kpi-new {
+      border-left: 4px solid var(--green);
+    }
+
+    .kpi-card.kpi-rise {
+      border-left: 4px solid var(--amber);
+    }
+
+    .kpi-label {
+      font-size: 0.76rem;
+      color: var(--text-secondary);
+      font-weight: 600;
+    }
+
+    .kpi-value {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .filter-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: rgba(59, 130, 246, 0.22);
+      border-color: var(--blue);
+      color: #ffffff;
+    }
+
+    .search-input {
+      background: #090e1a;
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      width: 210px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--cyan);
+    }
+
+    /* Main 2-Column Layout (Left Tech Tree + Right R44 Detail Panel) */
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: 1fr 440px;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 1180px) {
+      .workspace-grid {
+        grid-template-columns: 1fr;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile Modal Close Button & Backdrop (hidden on desktop >= 901px) */
+    .mobile-close-bar {
+      display: none;
+    }
+
+    .mobile-modal-backdrop {
+      display: none;
+    }
+
+    @media (max-width: 900px) {
+      body {
+        padding: 12px 12px 32px;
+      }
+
+      .top-header {
+        padding: 14px 14px;
+        border-radius: 12px;
+      }
+
+      .brand-title {
+        font-size: 1.22rem;
+        line-height: 1.35;
+      }
+
+      .brand-sub {
+        font-size: 0.78rem;
+      }
+
+      .receipt-box {
+        width: 100%;
+        text-align: left;
+        font-size: 0.75rem;
+        padding: 8px 12px;
+      }
+
+      /* 9 Category Tabs horizontal touch swipe on mobile */
+      .category-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 6px;
+        margin-bottom: 14px;
+        scrollbar-width: thin;
+      }
+
+      .cat-tab {
+        flex-shrink: 0;
+        padding: 8px 12px;
+        font-size: 0.8rem;
+      }
+
+      /* 2x2 KPI Grid & Wrapped Filter Controls on Mobile */
+      .kpi-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+
+      .kpi-card {
+        padding: 10px 12px;
+      }
+
+      .kpi-value {
+        font-size: 1.2rem;
+      }
+
+      .filter-controls {
+        width: 100%;
+        gap: 6px;
+      }
+
+      .filter-btn {
+        padding: 7px 10px;
+        font-size: 0.76rem;
+        flex: 1 1 auto;
+        text-align: center;
+      }
+
+      .search-input {
+        width: 100%;
+        flex: 1 1 100%;
+        font-size: 0.84rem;
+        padding: 9px 12px;
+      }
+
+      .branch-header {
+        padding: 13px 14px;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .branch-stats {
+        width: 100%;
+        justify-content: flex-end;
+      }
+
+      .branch-body {
+        padding: 12px 12px;
+      }
+
+      .company-cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Mobile Bottom-Sheet / Overlay Modal for R44 Detail Panel */
+      .mobile-modal-backdrop.mobile-open {
+        display: block;
+        position: fixed;
+        inset: 0;
+        background: rgba(3, 7, 18, 0.78);
+        backdrop-filter: blur(3px);
+        z-index: 998;
+      }
+
+      .detail-panel {
+        display: none;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        top: auto;
+        max-height: 86vh;
+        overflow-y: auto;
+        z-index: 999;
+        border-radius: 18px 18px 0 0;
+        border-top: 2px solid var(--cyan);
+        padding: 16px 16px 28px;
+        box-shadow: 0 -10px 35px rgba(0, 0, 0, 0.75);
+      }
+
+      .detail-panel.mobile-open {
+        display: block;
+      }
+
+      .mobile-close-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        position: sticky;
+        top: -16px;
+        background: var(--bg-panel);
+        z-index: 5;
+        padding-top: 4px;
+      }
+
+      .mobile-close-title {
+        font-size: 0.78rem;
+        font-weight: 800;
+        color: var(--cyan);
+      }
+
+      .mobile-close-btn {
+        background: rgba(244, 63, 94, 0.18);
+        border: 1px solid var(--rose);
+        color: #fda4af;
+        font-size: 0.8rem;
+        font-weight: 800;
+        padding: 5px 12px;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+    }
+
+    /* Left Panel: Tech Evolution Tree Branches */
+    .branches-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .branch-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: border-color 0.2s;
+    }
+
+    .branch-card:hover {
+      border-color: #334a73;
+    }
+
+    .branch-header {
+      background: linear-gradient(90deg, rgba(21, 31, 52, 0.95) 0%, rgba(15, 22, 38, 0.95) 100%);
+      padding: 16px 20px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      border-bottom: 1px solid var(--border);
+      user-select: none;
+    }
+
+    .branch-title-area {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .branch-title-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .branch-code {
+      background: var(--blue);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .branch-name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .evolution-banner {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid var(--cyan);
+      padding: 6px 12px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      color: #bae6fd;
+    }
+
+    .branch-stats {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .stat-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .stat-pill.highlight {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.4);
+      color: #34d399;
+    }
+
+    .accordion-icon {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      transition: transform 0.2s ease;
+      margin-left: 4px;
+    }
+
+    .branch-card.collapsed .accordion-icon {
+      transform: rotate(-90deg);
+    }
+
+    .branch-card.collapsed .branch-body {
+      display: none;
+    }
+
+    .branch-body {
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Upper Highlight Zone: NEW & RISE */
+    .new-rise-zone {
+      background: var(--bg-highlight);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+
+    .zone-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #34d399;
+    }
+
+    .zone-sub {
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      font-weight: 500;
+    }
+
+    .company-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+
+    .comp-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+
+    .comp-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    .comp-card.selected {
+      border: 2px solid var(--cyan);
+      background: #1a2844;
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.22);
+    }
+
+    .comp-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .comp-name-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .comp-name {
+      font-size: 1rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .comp-ticker {
+      font-size: 0.73rem;
+      color: var(--text-secondary);
+      font-family: monospace;
+    }
+
+    .badge {
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .badge-kr {
+      background: rgba(59, 130, 246, 0.2);
+      border: 1px solid #3b82f6;
+      color: #93c5fd;
+    }
+
+    .badge-us {
+      background: rgba(168, 85, 247, 0.2);
+      border: 1px solid #a855f7;
+      color: #d8b4fe;
+    }
+
+    .badge-eu {
+      background: rgba(14, 165, 233, 0.2);
+      border: 1px solid #0ea5e9;
+      color: #7dd3fc;
+    }
+
+    .badge-jp {
+      background: rgba(244, 63, 94, 0.2);
+      border: 1px solid #f43f5e;
+      color: #fda4af;
+    }
+
+    .badge-cn {
+      background: rgba(249, 115, 22, 0.2);
+      border: 1px solid #f97316;
+      color: #fdba74;
+    }
+
+    .badge-new {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid #10b981;
+      color: #34d399;
+    }
+
+    .badge-rise {
+      background: rgba(245, 158, 11, 0.22);
+      border: 1px solid #f59e0b;
+      color: #fcd34d;
+    }
+
+    .badge-leader {
+      background: rgba(148, 163, 184, 0.18);
+      border: 1px solid #64748b;
+      color: #cbd5e1;
+    }
+
+    .badge-r44-CONFIRMED {
+      background: rgba(16, 185, 129, 0.18);
+      color: #34d399;
+      border: 1px solid rgba(16, 185, 129, 0.45);
+    }
+
+    .badge-r44-CONDITIONAL {
+      background: rgba(56, 189, 248, 0.16);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+    }
+
+    .badge-r44-UNVERIFIED {
+      background: rgba(244, 63, 94, 0.16);
+      color: #fda4af;
+      border: 1px solid rgba(244, 63, 94, 0.4);
+    }
+
+    .comp-weapon {
+      font-size: 0.81rem;
+      color: #cbd5e1;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      line-height: 1.45;
+    }
+
+    .comp-meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    /* Lower Reference Zone: Existing Leaders */
+    .leader-zone {
+      background: var(--bg-leader);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 15px;
+    }
+
+    .leader-header {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .leader-tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .leader-tag {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 0.8rem;
+      color: #e2e8f0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.15s;
+    }
+
+    .leader-tag:hover,
+    .leader-tag.selected {
+      border-color: var(--cyan);
+      background: rgba(56, 189, 248, 0.15);
+      color: #ffffff;
+    }
+
+    /* Right Panel: R44 Fact-Check Detail Inspector */
+    .detail-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      position: sticky;
+      top: 20px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+
+    .detail-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+    }
+
+    .detail-branch-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    .detail-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .detail-comp-name {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .detail-counters {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      background: rgba(7, 11, 20, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.76rem;
+      margin-top: 10px;
+    }
+
+    .detail-counters div strong {
+      display: block;
+      color: var(--text-secondary);
+      font-size: 0.7rem;
+    }
+
+    .detail-counters div span {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .r44-section-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .r44-box {
+      border-radius: 10px;
+      padding: 13px 15px;
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      line-height: 1.55;
+    }
+
+    .r44-weapon-box {
+      background: rgba(16, 185, 129, 0.1);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-left: 4px solid var(--green);
+      color: #ecfdf5;
+    }
+
+    .r44-weapon-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #34d399;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .r44-limit-box {
+      background: rgba(245, 158, 11, 0.09);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-left: 4px solid var(--amber);
+      color: #fef3c7;
+    }
+
+    .r44-limit-title {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #fbbf24;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-height: 360px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .timeline-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.81rem;
+      transition: border-color 0.15s;
+    }
+
+    .timeline-item:hover {
+      border-color: var(--cyan);
+    }
+
+    .timeline-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      margin-bottom: 4px;
+    }
+
+    .timeline-link {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 600;
+      display: block;
+      line-height: 1.4;
+    }
+
+    .timeline-link:hover {
+      color: var(--cyan);
+      text-decoration: underline;
+    }
+
+    .empty-msg {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      padding: 12px;
+      text-align: center;
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 1. TOP HEADER -->
+    <header class="top-header">
+      <div class="brand-row">
+        <div class="brand-left">
+          <div class="brand-pill-row">
+            <span class="brand-badge">AARS TECH TREE v1.0 · LIVE</span>
+            <span class="isolation-badge">STRICT ISOLATION · R44 FACT-BOUND</span>
+          </div>
+          <h1 class="brand-title">AARS 기술 병목 진화 트리 &amp; 신규 수혜 기업 추적기</h1>
+          <p class="brand-sub">넓은 그물(KR+US 무료 RSS 카운터)로 NEW·RISE 후보를 포착하고, 좁은 바늘(R44 원칙)로 확인된 무기와 미확인 한계를 분리합니다.</p>
+        </div>
+        <div class="receipt-box" id="receiptBox">
+          <div>마지막 갱신: <strong id="lastUpdatedText">-</strong></div>
+          <div id="receiptSummaryText">데이터 로딩 중...</div>
+        </div>
+      </div>
+
+      <!-- 9 Official Category Tabs -->
+      <div class="category-tabs" id="categoryTabs"></div>
+
+      <!-- Summary KPIs & Filter Bar -->
+      <div class="kpi-filter-bar">
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <span class="kpi-label">활성 세부 병목 가지</span>
+            <span class="kpi-value" id="kpiBranches">0</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label" id="kpiCompaniesLabel">추적 중인 기업</span>
+            <span class="kpi-value" id="kpiCompanies">0</span>
+          </div>
+          <div class="kpi-card kpi-new">
+            <span class="kpi-label">🆕 신규 진입 (NEW)</span>
+            <span class="kpi-value" id="kpiNew" style="color: #34d399;">0</span>
+          </div>
+          <div class="kpi-card kpi-rise">
+            <span class="kpi-label">🔥 급부상 (RISE)</span>
+            <span class="kpi-value" id="kpiRise" style="color: #fbbf24;">0</span>
+          </div>
+        </div>
+
+        <div class="filter-controls">
+          <button class="filter-btn market-filter-btn active" data-market="ALL">전체 시장</button>
+          <button class="filter-btn market-filter-btn" data-market="KR">🇰🇷 KR 한국</button>
+          <button class="filter-btn market-filter-btn" data-market="GLOBAL">🌐 해외 글로벌</button>
+          <span style="color: var(--border); margin: 0 2px;">|</span>
+          <button class="filter-btn view-filter-btn active" data-view="ALL">전체 보기</button>
+          <button class="filter-btn view-filter-btn" data-view="NEW_RISE">🆕🔥 NEW·RISE만</button>
+          <input type="text" id="searchInput" class="search-input" placeholder="기업명·키워드·무기 검색..." />
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. MAIN WORKSPACE: LEFT TECH TREE + RIGHT R44 PANEL -->
+    <div class="mobile-modal-backdrop" id="mobileModalBackdrop"></div>
+    <main class="workspace-grid">
+      <section class="branches-column" id="branchesContainer"></section>
+
+      <aside class="detail-panel" id="detailPanel">
+        <div class="empty-msg">좌측 기술 트리에서 기업 카드를 클릭하면 R44 팩트체크(확인된 무기 vs 미확인 한계)와 근거 기사 타임라인이 표시됩니다.</div>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Local CORS-free data bridge -->
+  <script src="tech_tree_data.js"></script>
+  <script>
+    (function () {
+      const config = window.AARS_TECH_TREE_CONFIG || { categories: [] };
+      const state = window.AARS_TECH_TREE_STATE || { branches: {}, last_run_receipt: {} };
+
+      const firstEnabledCat = (config.categories || []).find((c) => c.enabled) || { id: "SEMICONDUCTOR" };
+      let currentCategoryId = firstEnabledCat.id || "SEMICONDUCTOR";
+      let currentMarketFilter = "ALL";
+      let currentViewFilter = "ALL";
+      let searchQuery = "";
+      let selectedCompanyKey = null; // "branch_id::company_name"
+
+      const categoryTabsEl = document.getElementById("categoryTabs");
+      const branchesContainerEl = document.getElementById("branchesContainer");
+      const detailPanelEl = document.getElementById("detailPanel");
+      const mobileModalBackdropEl = document.getElementById("mobileModalBackdrop");
+      const lastUpdatedTextEl = document.getElementById("lastUpdatedText");
+      const receiptSummaryTextEl = document.getElementById("receiptSummaryText");
+
+      function openMobileDetailModal() {
+        if (window.innerWidth <= 900) {
+          detailPanelEl.classList.add("mobile-open");
+          if (mobileModalBackdropEl) mobileModalBackdropEl.classList.add("mobile-open");
+        }
+      }
+
+      function closeMobileDetailModal() {
+        detailPanelEl.classList.remove("mobile-open");
+        if (mobileModalBackdropEl) mobileModalBackdropEl.classList.remove("mobile-open");
+      }
+
+      if (mobileModalBackdropEl) {
+        mobileModalBackdropEl.addEventListener("click", closeMobileDetailModal);
+      }
+
+      function getCurrentCategory() {
+        return (
+          (config.categories || []).find((c) => c.id === currentCategoryId) ||
+          (config.categories || [])[0] ||
+          { id: "SEMICONDUCTOR", name_ko: "반도체", branches: [] }
+        );
+      }
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function renderCompanyMarketBadge(market, isDetail) {
+        const m = String(market || "KR").toUpperCase();
+        if (m === "KR") {
+          return `<span class="badge badge-kr">${isDetail ? "[KR 한국]" : "[KR]"}</span>`;
+        }
+        if (m === "EU") {
+          return `<span class="badge badge-eu">${isDetail ? "[EU 유럽]" : "[EU]"}</span>`;
+        }
+        if (m === "JP") {
+          return `<span class="badge badge-jp">${isDetail ? "[JP 일본]" : "[JP]"}</span>`;
+        }
+        if (m === "CN") {
+          return `<span class="badge badge-cn">${isDetail ? "[CN 중국]" : "[CN]"}</span>`;
+        }
+        return `<span class="badge badge-us">${isDetail ? `[${escapeHtml(m)} 미국]` : `[${escapeHtml(m)}]`}</span>`;
+      }
+
+      function renderArticleMarketBadge(market) {
+        const m = String(market || "KR");
+        const cls = m.startsWith("KR") ? "badge-kr" : "badge-us";
+        return `<span class="badge ${cls}">${escapeHtml(m)}</span>`;
+      }
+
+      function renderHeader() {
+        lastUpdatedTextEl.textContent = state.last_updated || "-";
+        const rec = state.last_run_receipt || {};
+        const catRecMap = rec.category_receipts || {};
+        const curCat = getCurrentCategory();
+        const curCatRec = catRecMap[curCat.id];
+
+        if (curCatRec && curCatRec.collected_total !== undefined) {
+          receiptSummaryTextEl.innerHTML =
+            `[${escapeHtml(curCat.name_ko || curCat.name)}] 수집 <strong>${curCatRec.collected_total}건</strong> ` +
+            `(KR ${curCatRec.collected_kr || 0} / US ${curCatRec.collected_us || 0}) → 매핑 <strong>${curCatRec.mapped_articles || 0}건</strong> ` +
+            `· 전체 활성 <strong>${rec.active_categories_count || 4}개 카테고리</strong>`;
+        } else if (rec.collected_total !== undefined) {
+          receiptSummaryTextEl.innerHTML =
+            `최근 수집 <strong>${rec.collected_total}건</strong> (KR ${rec.collected_kr || 0} / US ${rec.collected_us || 0}) → ` +
+            `가지 매핑 <strong>${rec.mapped_articles || 0}건</strong>`;
+        } else {
+          receiptSummaryTextEl.textContent = "1_update_tree.py 실행 영수증 대기 중";
+        }
+
+        // Render 9 categories (showing branch count on both active and waiting tabs)
+        categoryTabsEl.innerHTML = (config.categories || [])
+          .map((cat) => {
+            const isEnabled = Boolean(cat.enabled);
+            const isSelectedCat = cat.id === currentCategoryId;
+            const branchCnt = (cat.branches || []).length;
+            let cls = "cat-tab";
+            if (!isEnabled) {
+              cls += " disabled";
+            } else if (isSelectedCat) {
+              cls += " active";
+            }
+            const catTitle = cat.name_ko || cat.name || cat.id;
+            const badge = isEnabled
+              ? `<span class="cat-state-badge cat-state-on">${branchCnt}가지 · ON</span>`
+              : `<span class="cat-state-badge cat-state-off">${branchCnt}가지 · 대기</span>`;
+            return `
+              <div class="${cls}" title="${escapeHtml(cat.description_ko || "")}" data-cat="${escapeHtml(cat.id)}" data-enabled="${isEnabled}">
+                <span>${cat.icon || "📁"} ${escapeHtml(catTitle)}</span>
+                ${badge}
+              </div>
+            `;
+          })
+          .join("");
+
+        categoryTabsEl.querySelectorAll(".cat-tab").forEach((tab) => {
+          tab.addEventListener("click", () => {
+            const cid = tab.getAttribute("data-cat");
+            if (tab.getAttribute("data-enabled") === "true") {
+              if (cid && cid !== currentCategoryId) {
+                currentCategoryId = cid;
+                selectedCompanyKey = null;
+                renderHeader();
+                updateKPIs();
+                renderBranches();
+              }
+            } else {
+              const catObj = (config.categories || []).find((c) => c.id === cid);
+              const bNames = ((catObj && catObj.branches) || [])
+                .map((b, i) => `  ${i + 1}. ${b.name_ko || b.name}`)
+                .join("\n");
+              alert(
+                `[${(catObj && (catObj.name_ko || catObj.name)) || cid}] 카테고리는 총 ${((catObj && catObj.branches) || []).length}개 세부 병목 가지가 마스터 뼈대에 등록되어 있습니다 (현재 대기 상태).\n\n` +
+                `${bNames}\n\n` +
+                `tech_tree_config.json에서 "enabled": true로 전환하면 즉시 수집·검증이 활성화됩니다.`
+              );
+            }
+          });
+        });
+      }
+
+      function getFilteredCompanies(branchObj) {
+        const compMap = branchObj.companies || {};
+        return Object.values(compMap).filter((c) => {
+          if (currentMarketFilter === "KR" && c.market !== "KR") return false;
+          if (currentMarketFilter === "GLOBAL" && c.market === "KR") return false;
+          if (currentViewFilter === "NEW_RISE" && c.status === "LEADER") return false;
+          if (searchQuery) {
+            const hay = `${c.name} ${c.ticker || ""} ${c.confirmed_weapon_ko || ""} ${c.unconfirmed_limit_ko || ""}`.toLowerCase();
+            if (!hay.includes(searchQuery.toLowerCase())) return false;
+          }
+          return true;
+        });
+      }
+
+      function updateKPIs() {
+        const curCat = getCurrentCategory();
+        const branchesList = curCat.branches || [];
+        let totalComp = 0;
+        let newCount = 0;
+        let riseCount = 0;
+
+        branchesList.forEach((b) => {
+          const bState = (state.branches || {})[b.branch_id] || { companies: {} };
+          Object.values(bState.companies || {}).forEach((c) => {
+            totalComp++;
+            if (c.status === "NEW") newCount++;
+            else if (c.status === "RISE") riseCount++;
+          });
+        });
+
+        const catLabel = curCat.name_ko || curCat.name || "기술";
+        const kpiCompaniesLabelEl = document.getElementById("kpiCompaniesLabel");
+        if (kpiCompaniesLabelEl) {
+          kpiCompaniesLabelEl.textContent = `추적 중인 ${catLabel} 기업`;
+        }
+        document.getElementById("kpiBranches").textContent = `${branchesList.length}개`;
+        document.getElementById("kpiCompanies").textContent = `${totalComp}사`;
+        document.getElementById("kpiNew").textContent = `${newCount}사`;
+        document.getElementById("kpiRise").textContent = `${riseCount}사`;
+      }
+
+      function renderBranches() {
+        const curCat = getCurrentCategory();
+        const branchesList = curCat.branches || [];
+
+        let firstAvailableKey = null;
+
+        branchesContainerEl.innerHTML = branchesList
+          .map((bCfg) => {
+            const bid = bCfg.branch_id;
+            const bState = (state.branches || {})[bid] || {
+              branch_id: bid,
+              name_ko: bCfg.name_ko,
+              evolution_note: bCfg.evolution_note,
+              article_count_30d: 0,
+              recent_articles: [],
+              companies: {},
+            };
+
+            const filtered = getFilteredCompanies(bState);
+            const newRiseList = filtered
+              .filter((c) => c.status === "NEW" || c.status === "RISE")
+              .sort((a, b) => {
+                const aRise = a.status === "RISE" ? 1 : 0;
+                const bRise = b.status === "RISE" ? 1 : 0;
+                if (aRise !== bRise) return bRise - aRise;
+                return (b.count_30d || 0) - (a.count_30d || 0);
+              });
+
+            const leaderList = filtered.filter((c) => c.status === "LEADER");
+
+            if (!firstAvailableKey && newRiseList.length > 0) {
+              firstAvailableKey = `${bid}::${newRiseList[0].name}`;
+            } else if (!firstAvailableKey && leaderList.length > 0) {
+              firstAvailableKey = `${bid}::${leaderList[0].name}`;
+            }
+
+            const newRiseCardsHtml = newRiseList.length
+              ? `<div class="company-cards-grid">` +
+                newRiseList
+                  .map((c) => {
+                    const key = `${bid}::${c.name}`;
+                    const isSelected = selectedCompanyKey === key ? "selected" : "";
+                    const marketBadge = renderCompanyMarketBadge(c.market, false);
+                    const statusBadge =
+                      c.status === "RISE"
+                        ? `<span class="badge badge-rise">🔥 RISE</span>`
+                        : `<span class="badge badge-new">🆕 NEW</span>`;
+                    const r44Status = c.r44_status || "UNVERIFIED";
+                    const r44Badge = `<span class="badge badge-r44-${escapeHtml(r44Status)}">R44: ${escapeHtml(r44Status)}</span>`;
+                    const countTotal = c.count_total !== undefined ? c.count_total : 0;
+                    const count30d = c.count_30d !== undefined ? c.count_30d : 0;
+
+                    return `
+                      <div class="comp-card ${isSelected}" data-key="${escapeHtml(key)}">
+                        <div class="comp-top-row">
+                          <div class="comp-name-wrap">
+                            ${marketBadge}
+                            <span class="comp-name">${escapeHtml(c.name)}</span>
+                            ${c.ticker ? `<span class="comp-ticker">${escapeHtml(c.ticker)}</span>` : ""}
+                          </div>
+                          ${statusBadge}
+                        </div>
+                        <div class="comp-weapon">⚔️ ${escapeHtml(c.confirmed_weapon_ko || "R44 팩트체크 대기 중")}</div>
+                        <div class="comp-meta-row">
+                          <span>누적 <strong>${countTotal}</strong> · 30일 <strong>${count30d}</strong>건</span>
+                          ${r44Badge}
+                        </div>
+                      </div>
+                    `;
+                  })
+                  .join("") +
+                `</div>`
+              : `<div class="empty-msg">현재 필터 조건에서 포착된 NEW / RISE 기업이 없습니다.</div>`;
+
+            const leaderTagsHtml = leaderList.length
+              ? `<div class="leader-tags-row">` +
+                leaderList
+                  .map((c) => {
+                    const key = `${bid}::${c.name}`;
+                    const isSelected = selectedCompanyKey === key ? "selected" : "";
+                    const mBadge = renderCompanyMarketBadge(c.market, false);
+                    const countTotal = c.count_total !== undefined ? c.count_total : 0;
+                    const count30d = c.count_30d !== undefined ? c.count_30d : 0;
+                    return `
+                      <div class="leader-tag ${isSelected}" data-key="${escapeHtml(key)}">
+                        ${mBadge}
+                        <strong>${escapeHtml(c.name)}</strong>
+                        <span style="color: var(--text-muted); font-size: 0.72rem;">(누적 ${countTotal} / 30일 ${count30d})</span>
+                      </div>
+                    `;
+                  })
+                  .join("") +
+                `</div>`
+              : `<div style="font-size: 0.76rem; color: var(--text-muted);">표시할 기존 주도 기업 없음</div>`;
+
+            const articleCount = bState.article_count_30d !== undefined
+              ? bState.article_count_30d
+              : (bState.recent_articles || []).length;
+            const hideLeaderZoneAttr = currentViewFilter === "NEW_RISE" ? 'style="display: none;"' : "";
+            // Auto-expand only branches with >=1 NEW/RISE company; collapse 0 NEW/RISE branches by default
+            const autoCollapseClass = newRiseList.length > 0 ? "" : "collapsed";
+            const bTitle = bCfg.name_ko || bCfg.name || bid;
+
+            return `
+              <article class="branch-card ${autoCollapseClass}" data-branch="${escapeHtml(bid)}">
+                <div class="branch-header">
+                  <div class="branch-title-area">
+                    <div class="branch-title-row">
+                      <span class="branch-code">${escapeHtml(bCfg.branch_code || "B")}</span>
+                      <h2 class="branch-name">${escapeHtml(bTitle)}</h2>
+                    </div>
+                    <div class="evolution-banner">🧭 <strong>진화 방향:</strong> ${escapeHtml(bCfg.evolution_note)}</div>
+                  </div>
+                  <div class="branch-stats">
+                    <span class="stat-pill ${newRiseList.length > 0 ? "highlight" : ""}">NEW·RISE ${newRiseList.length}사</span>
+                    <span class="stat-pill">30일 기사 ${articleCount}건</span>
+                    <span class="accordion-icon">▼</span>
+                  </div>
+                </div>
+
+                <div class="branch-body">
+                  <!-- Upper Highlight Box: NEW / RISE -->
+                  <div class="new-rise-zone">
+                    <div class="zone-header">
+                      <span>🆕 신규 진입 / 🔥 급부상 포착 기업 (NEW · RISE)</span>
+                      <span class="zone-sub">클릭 시 우측 R44 팩트체크 상세 확인</span>
+                    </div>
+                    ${newRiseCardsHtml}
+                  </div>
+
+                  <!-- Lower Compact Box: Existing Leaders -->
+                  <div class="leader-zone" ${hideLeaderZoneAttr}>
+                    <div class="leader-header">
+                      <span>🏛️ 기존 주도 기업 (LEADER — 기준점 참고용)</span>
+                      <span>${leaderList.length}사</span>
+                    </div>
+                    ${leaderTagsHtml}
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join("");
+
+        // Auto-select first company if none selected
+        if (!selectedCompanyKey && firstAvailableKey) {
+          selectedCompanyKey = firstAvailableKey;
+        }
+
+        // Bind accordion toggle
+        branchesContainerEl.querySelectorAll(".branch-header").forEach((hdr) => {
+          hdr.addEventListener("click", () => {
+            hdr.parentElement.classList.toggle("collapsed");
+          });
+        });
+
+        // Bind company selection
+        branchesContainerEl.querySelectorAll("[data-key]").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.stopPropagation();
+            selectedCompanyKey = el.getAttribute("data-key");
+            branchesContainerEl.querySelectorAll("[data-key]").forEach((node) => {
+              node.classList.toggle("selected", node.getAttribute("data-key") === selectedCompanyKey);
+            });
+            renderDetailPanel();
+            openMobileDetailModal();
+          });
+        });
+
+        renderDetailPanel();
+      }
+
+      function renderDetailPanel() {
+        if (!selectedCompanyKey) {
+          detailPanelEl.innerHTML = `<div class="empty-msg">좌측에서 기업을 선택하세요.</div>`;
+          return;
+        }
+        const [bid, cname] = selectedCompanyKey.split("::");
+        const curCat = getCurrentCategory();
+        const bCfg = (curCat.branches || []).find((b) => b.branch_id === bid) || {};
+        const bState = (state.branches || {})[bid] || { companies: {}, recent_articles: [] };
+        const comp = (bState.companies || {})[cname];
+
+        if (!comp) {
+          detailPanelEl.innerHTML = `<div class="empty-msg">선택한 기업 정보를 찾을 수 없습니다.</div>`;
+          return;
+        }
+
+        const marketBadge = renderCompanyMarketBadge(comp.market, true);
+
+        const statusBadge =
+          comp.status === "RISE"
+            ? `<span class="badge badge-rise">🔥 급부상 (RISE)</span>`
+            : comp.status === "NEW"
+            ? `<span class="badge badge-new">🆕 신규 진입 (NEW)</span>`
+            : `<span class="badge badge-leader">🏛️ 기존 주도 (LEADER)</span>`;
+
+        const r44Status = comp.r44_status || "UNVERIFIED";
+        const r44Badge = `<span class="badge badge-r44-${escapeHtml(r44Status)}">R44 판정: ${escapeHtml(r44Status)}</span>`;
+
+        const rawArticles = (comp.evidence_articles && comp.evidence_articles.length > 0)
+          ? comp.evidence_articles
+          : (bState.recent_articles || []).slice(0, 5);
+
+        // Enforce strict descending sort by date (newest first)
+        const articles = [...rawArticles].sort((a, b) =>
+          String(b.date || "").localeCompare(String(a.date || ""))
+        );
+
+        const articlesHtml = articles.length
+          ? `<div class="timeline-list">` +
+            articles
+              .map(
+                (a) => `
+                <div class="timeline-item">
+                  <div class="timeline-meta">
+                    <span>📅 ${escapeHtml(a.date || "-")} · ${escapeHtml(a.source || "News")}</span>
+                    ${renderArticleMarketBadge(a.market)}
+                  </div>
+                  <a class="timeline-link" href="${escapeHtml(a.url || "#")}" target="_blank" rel="noopener noreferrer">
+                    ${escapeHtml(a.title || "제목 없음")} ↗
+                  </a>
+                </div>
+              `
+              )
+              .join("") +
+            `</div>`
+          : `<div class="empty-msg">연결된 근거 기사가 아직 없습니다.</div>`;
+
+        const countTotal = comp.count_total !== undefined ? comp.count_total : 0;
+        const count30d = comp.count_30d !== undefined ? comp.count_30d : 0;
+
+        detailPanelEl.innerHTML = `
+          <div class="mobile-close-bar">
+            <span class="mobile-close-title">🔬 R44 기업 팩트체크 상세</span>
+            <button type="button" class="mobile-close-btn" id="mobileCloseBtn">✕ 닫기</button>
+          </div>
+          <div class="detail-header">
+            <div class="detail-branch-label">🌿 ${escapeHtml(bCfg.branch_code || "")} · ${escapeHtml(bCfg.name_ko || bid)}</div>
+            <div class="detail-title-row">
+              <h2 class="detail-comp-name">${escapeHtml(comp.name)}</h2>
+              ${comp.ticker ? `<span class="comp-ticker">(${escapeHtml(comp.ticker)})</span>` : ""}
+            </div>
+            <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+              ${marketBadge}
+              ${statusBadge}
+              ${r44Badge}
+            </div>
+            <div class="detail-counters">
+              <div><strong>누적 언급</strong><span>${countTotal}회</span></div>
+              <div><strong>최근 30일</strong><span>${count30d}회</span></div>
+              <div><strong>최초 / 최근 포착</strong><span style="font-size: 0.78rem;">${escapeHtml(comp.last_seen || "-")}</span></div>
+            </div>
+          </div>
+
+          <div class="r44-section-title">
+            <span>🔬 R44 팩트체크 (사실 vs 미확인 한계 분리)</span>
+          </div>
+
+          <div class="r44-box r44-weapon-box">
+            <div class="r44-weapon-title">⚔️ 확인된 무기 (Confirmed Weapon)</div>
+            <div>${escapeHtml(comp.confirmed_weapon_ko || "R44 팩트체크 대기 중")}</div>
+          </div>
+
+          <div class="r44-box r44-limit-box">
+            <div class="r44-limit-title">⚠️ 미확인 한계 및 리스크 (Unconfirmed Limit)</div>
+            <div>${escapeHtml(comp.unconfirmed_limit_ko || "양산 납품 및 매출 귀속 범위 미확인")}</div>
+          </div>
+
+          <div class="r44-section-title" style="margin-top: 18px;">
+            <span>📰 최근 근거 기사 타임라인 (${articles.length}건)</span>
+          </div>
+          ${articlesHtml}
+        `;
+        const mobileCloseBtnEl = document.getElementById("mobileCloseBtn");
+        if (mobileCloseBtnEl) {
+          mobileCloseBtnEl.addEventListener("click", closeMobileDetailModal);
+        }
+      }
+
+      // Market Filter button bindings (전체 시장 / KR 한국 / 해외 글로벌)
+      document.querySelectorAll(".market-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".market-filter-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          currentMarketFilter = btn.getAttribute("data-market") || "ALL";
+          selectedCompanyKey = null;
+          renderBranches();
+        });
+      });
+
+      // View Filter button bindings (전체 보기 / NEW·RISE만)
+      document.querySelectorAll(".view-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".view-filter-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          currentViewFilter = btn.getAttribute("data-view") || "ALL";
+          selectedCompanyKey = null;
+          renderBranches();
+        });
+      });
+
+      document.getElementById("searchInput").addEventListener("input", (e) => {
+        searchQuery = e.target.value.trim();
+        selectedCompanyKey = null;
+        renderBranches();
+      });
+
+      renderHeader();
+      updateKPIs();
+      renderBranches();
+    })();
+  </script>
+</body>
+</html>

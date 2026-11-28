@@ -1,0 +1,6 @@
+# AARS TECH TREE Security Guardrail
+# Block all scripts, configs, DBs, secrets, and logs; allow ONLY static web viewer files.
+*
+!.gitignore
+!index.html
+!tech_tree_data.js
