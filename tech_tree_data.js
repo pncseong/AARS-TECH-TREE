@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-11-28 20:54:39 KST",
+  "last_updated": "2026-11-29 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-11-28 20:54:39 KST",
+    "executed_at": "2026-11-29 09:00:02 KST",
     "active_categories_count": 9,
-    "collected_total": 583,
-    "collected_kr": 337,
-    "collected_us": 246,
-    "mapped_articles": 583,
+    "collected_total": 600,
+    "collected_kr": 345,
+    "collected_us": 255,
+    "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 23,
-    "rise_count": 38,
+    "new_count": 25,
+    "rise_count": 36,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2688,8 +2688,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 110,
         "stored_articles": 110,
         "total_companies": 43,
-        "new_count": 8,
-        "rise_count": 9,
+        "new_count": 9,
+        "rise_count": 8,
         "leader_count": 26,
         "new_rise_names": [
           "Entegris",
@@ -2766,8 +2766,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 53,
         "stored_articles": 53,
         "total_companies": 19,
-        "new_count": 2,
-        "rise_count": 2,
+        "new_count": 3,
+        "rise_count": 1,
         "leader_count": 15,
         "new_rise_names": [
           "Applied Optoelectronics",
@@ -2866,10 +2866,10 @@ window.AARS_TECH_TREE_STATE = {
         "category_id": "QUANTUM",
         "name_ko": "양자 컴퓨터",
         "branch_count": 4,
-        "collected_total": 52,
-        "collected_kr": 27,
-        "collected_us": 25,
-        "mapped_articles": 52,
+        "collected_total": 69,
+        "collected_kr": 35,
+        "collected_us": 34,
+        "mapped_articles": 69,
         "stored_articles": 69,
         "total_companies": 17,
         "new_count": 2,
@@ -4089,7 +4089,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CMP_CLEANING_MATERIALS",
       "name_ko": "초평탄화(CMP) · 세정 · 첨단 소재 (슬러리 · PR · 전구체)",
       "evolution_note": "하이브리드 본딩·GAA·BSPDN 공정에서 옹스트롬(Å) 단위 표면 거칠기 제어용 초평탄화(CMP) 슬러리/패드, 초순수 세정, EUV 포토레지스트(PR)·고순도 전구체 국산화 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-994F44A967",
@@ -4373,10 +4373,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "281740",
           "branch_id": "CMP_CLEANING_MATERIALS",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 18,
+      "article_count_30d": 17,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5229,7 +5229,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5419,7 +5419,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_TRANSCEIVER_16T",
       "name_ko": "초고속 광트랜시버 (800G → 1.6T · 3.2T)",
       "evolution_note": "400G/800G 플러그형 모듈 → 차세대 AI 클러스터(Blackwell/Rubin) 스위치 연결용 1.6T/3.2T 광트랜시버 및 저전력 LPO(Linear Pluggable Optics) 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-F89101BA79",
@@ -5769,10 +5769,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "389020",
           "category_id": "OPTICAL",
           "branch_id": "OPTICAL_TRANSCEIVER_16T",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6037,7 +6037,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_LASER_EML_DSP",
       "name_ko": "핵심 광소자 · 광원 · DSP (EML · CW레이저 · 광변조기)",
       "evolution_note": "단거리 VCSEL → 레인당 200G 전송에 필수적인 전계흡수변조레이저(EML)·실리콘포토닉스용 연속파(CW) 레이저 다이오드 및 3나노 PAM4 광 DSP 쇼티지 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-26EEB0908D",
@@ -6130,7 +6130,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 5,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11598,7 +11598,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ROBOT_LIGHTWEIGHT_PEEK_BATTERY",
       "name_ko": "로봇 전용 경량화 · 전원 · 열관리 (PEEK · 고출력 셀)",
       "evolution_note": "무거운 금속 프레임·저출력 배터리 → 휴머노이드 구동 시간(2시간→8시간) 연장을 위한 슈퍼엔지니어링 플라스틱(PEEK)/탄소섬유 경량화 및 고출력 원통형 셀 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-6330622DB7",
@@ -16598,25 +16598,12 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-11-28 20:55:08 KST",
+  "last_r44_verified_at": "2026-11-29 09:00:02 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-11-28 20:55:08 KST",
-    "skipped_existing_verified": 60,
-    "focus_batch_count": 1,
-    "total_newly_verified": 1,
-    "focus_results": [
-      {
-        "category_id": "QUANTUM",
-        "category_name_ko": "양자 컴퓨터",
-        "name": "Bluefors",
-        "market": "EU",
-        "ticker": "비상장 (핀란드)",
-        "status": "NEW",
-        "branch_id": "CRYOGENIC_QUANTUM_CONTROL_EQUIP",
-        "r44_status": "CONFIRMED",
-        "confirmed_weapon_ko": "초전도 양자컴퓨터(IBM, 구글 등)를 절대영도(10mK)로 냉각하는 극저온 무냉매 희석냉동기(Dilution Refrigerator) 글로벌 시장 점유율 압도적 1위",
-        "unconfirmed_limit_ko": "비상장(핀란드) 기업으로 직접 상장 주식 투자가 불가함"
-      }
-    ]
+    "verified_at": "2026-11-29 09:00:02 KST",
+    "skipped_existing_verified": 61,
+    "focus_batch_count": 0,
+    "total_newly_verified": 0,
+    "focus_results": []
   }
 };
