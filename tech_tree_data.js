@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-01 09:07:21 KST",
+  "last_updated": "2026-12-02 09:15:45 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-01 09:07:21 KST",
+    "executed_at": "2026-12-02 09:15:45 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-01 09:07:22 KST",
+  "last_r44_verified_at": "2026-12-02 09:15:46 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-01 09:07:22 KST",
+    "verified_at": "2026-12-02 09:15:46 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
