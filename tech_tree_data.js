@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-03 12:53:55 KST",
+  "last_updated": "2026-12-04 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-03 12:53:55 KST",
+    "executed_at": "2026-12-04 09:00:02 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -2890,7 +2890,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HBM_BONDING",
       "name_ko": "첨단 본딩 장비 (TC본더 → 플럭스리스 → 하이브리드 본딩)",
       "evolution_note": "기존 TC본더(MR-MUF/TC-NCF) → 플럭스리스(Fluxless) 본딩 → 무범프 하이브리드 본딩(Cu-to-Cu Hybrid Bonding)으로 16단 이상 HBM4 적층 두께·방열 병목 이동",
-      "article_count_30d": 8,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-C6052BD9B2",
@@ -3038,7 +3038,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -3175,7 +3175,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 5,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-03 12:53:57 KST",
+  "last_r44_verified_at": "2026-12-04 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-03 12:53:57 KST",
+    "verified_at": "2026-12-04 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
