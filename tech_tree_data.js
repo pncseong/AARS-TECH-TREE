@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-04 09:00:02 KST",
+  "last_updated": "2026-12-05 09:00:05 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-04 09:00:02 KST",
+    "executed_at": "2026-12-05 09:00:05 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -14094,7 +14094,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LEO_CONSTELLATION_REUSABLE_LAUNCH",
       "name_ko": "저궤도(LEO) 위성 군집 · 재사용 발사체 인프라",
       "evolution_note": "정지궤도(GEO) 고지연 위성 → 수천~수만 기 저궤도(LEO) 통신·초소형 SAR 감시 위성 대량 양산 및 kg당 발사 단가를 낮추는 재사용 메탄/고체 로켓 병목",
-      "article_count_30d": 21,
+      "article_count_30d": 20,
       "recent_articles": [
         {
           "article_id": "ART-7A8FF09212",
@@ -14519,7 +14519,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-04 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-05 09:00:05 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-04 09:00:03 KST",
+    "verified_at": "2026-12-05 09:00:05 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
