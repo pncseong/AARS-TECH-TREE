@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-05 09:00:05 KST",
+  "last_updated": "2026-12-06 09:00:10 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-05 09:00:05 KST",
+    "executed_at": "2026-12-06 09:00:10 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -4507,7 +4507,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CUSTOM_ASIC_CXL",
       "name_ko": "커스텀 AI 칩(ASIC) · 차세대 메모리 확장 (CXL · 베이스다이)",
       "evolution_note": "범용 GPU 독점 → 빅테크 자체 AI 가속기(Custom ASIC) 및 HBM4 파운드리 커스텀 로직 베이스다이·CXL(Compute Express Link)/PCIe Gen6 리타이머·고속 IP 병목 이동",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-CC5340B56B",
@@ -4737,7 +4737,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8139,7 +8139,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 11,
-          "count_30d": 11,
+          "count_30d": 10,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11598,7 +11598,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ROBOT_LIGHTWEIGHT_PEEK_BATTERY",
       "name_ko": "로봇 전용 경량화 · 전원 · 열관리 (PEEK · 고출력 셀)",
       "evolution_note": "무거운 금속 프레임·저출력 배터리 → 휴머노이드 구동 시간(2시간→8시간) 연장을 위한 슈퍼엔지니어링 플라스틱(PEEK)/탄소섬유 경량화 및 고출력 원통형 셀 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-6330622DB7",
@@ -11771,7 +11771,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 10,
+          "count_30d": 9,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15630,7 +15630,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CRYOGENIC_QUANTUM_CONTROL_EQUIP",
       "name_ko": "극저온 냉동기 · 양자 제어 소부장 (희석냉동기 · 극저온 케이블)",
       "evolution_note": "실험실 수작업 배선 → 초전도/실리콘스핀 큐비트를 절대영도(10~15mK)로 유지하는 대용량 희석냉동기(Dilution Refrigerator), 초전도 동축케이블, Cryo-CMOS RF 제어기 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-FA7E63F3C7",
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-05 09:00:05 KST",
+  "last_r44_verified_at": "2026-12-06 09:00:13 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-05 09:00:05 KST",
+    "verified_at": "2026-12-06 09:00:13 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
