@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-06 09:00:10 KST",
+  "last_updated": "2026-12-07 09:00:07 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-06 09:00:10 KST",
+    "executed_at": "2026-12-07 09:00:07 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 25,
-    "rise_count": 36,
+    "new_count": 26,
+    "rise_count": 35,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2744,8 +2744,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 85,
         "stored_articles": 85,
         "total_companies": 27,
-        "new_count": 2,
-        "rise_count": 4,
+        "new_count": 3,
+        "rise_count": 3,
         "leader_count": 21,
         "new_rise_names": [
           "로보티즈",
@@ -3380,7 +3380,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GLASS_SUBSTRATE",
       "name_ko": "유리기판 · 차세대 패키징 소재 (TGV · 인터포저 · 언더필)",
       "evolution_note": "유기(플라스틱) FC-BGA 대면적 휨(Warpage)·신호손실 한계 → 유리기판(Glass Core) 전환 및 TGV(유리관통전극) 레이저 가공·습식 식각·도금·싱귤레이션 병목 부상",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-7D3799DE54",
@@ -3761,7 +3761,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9102,7 +9102,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HIGH_EFFICIENCY_CHILLER_HYBRID",
       "name_ko": "고효율 칠러 · 공랭 하이브리드 · 폐열 회수",
       "evolution_note": "내부 액체냉각 열을 외부 대기권으로 최종 방출하는 2차 루프 병목 → 무급유 자기베어링 터보 냉동기(Chiller), 프리쿨링(Free Cooling) 공랭 하이브리드, 폐열 회수 히트펌프 급증",
-      "article_count_30d": 8,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-303C17B868",
@@ -9272,7 +9272,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11953,7 +11953,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MANUFACTURING_LOGISTICS_HUMANOID",
       "name_ko": "제조 · 물류 현장 자동화 (휴머노이드 투입 · AMR · 협동로봇)",
       "evolution_note": "안전펜스 내 고정형 산업로봇 → 완성차·물류 라인에 직접 투입되는 2족/모바일 휴머노이드, 자율주행 물류로봇(AMR), 고가반하중 협동로봇 병목",
-      "article_count_30d": 15,
+      "article_count_30d": 14,
       "recent_articles": [
         {
           "article_id": "ART-F4DEBFBA41",
@@ -12187,10 +12187,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "117730",
           "category_id": "AI_ROBOT",
           "branch_id": "MANUFACTURING_LOGISTICS_HUMANOID",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-06 09:00:13 KST",
+  "last_r44_verified_at": "2026-12-07 09:00:11 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-06 09:00:13 KST",
+    "verified_at": "2026-12-07 09:00:11 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
