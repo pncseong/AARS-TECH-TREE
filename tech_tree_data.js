@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-08 13:13:21 KST",
+  "last_updated": "2026-12-09 09:01:30 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-08 13:13:21 KST",
+    "executed_at": "2026-12-09 09:01:30 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -8912,7 +8912,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "IMMERSION_COOLING_DIELECTRIC_FLUID",
       "name_ko": "액침 냉각 (Immersion Cooling) · 특수 절연유",
       "evolution_note": "수냉 배관 복잡성·전력사용효율(PUE 1.4) 한계 → 서버 전체를 비전도성 특수 불소계/합성 탄화수소 절연유 수조에 담그는 단상/2상 액침냉각(PUE 1.05 이하) 및 친환경 냉각유 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-C84E0EDDAB",
@@ -8989,7 +8989,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12296,7 +12296,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MEDICAL_DEFENSE_SPECIAL_ROBOT",
       "name_ko": "의료 · 수술 · 국방 · 특수 환경 로봇",
       "evolution_note": "개복·수동 복강경 → 촉각 피드백·AI 영상 유도 최소침습 수술로봇(단일공·원격수술) 및 무인 전투·방산 4족/궤도 로봇 상용화 병목",
-      "article_count_30d": 21,
+      "article_count_30d": 20,
       "recent_articles": [
         {
           "article_id": "ART-6B0FA5AC39",
@@ -12509,7 +12509,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 11,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-08 13:14:48 KST",
+  "last_r44_verified_at": "2026-12-09 09:01:40 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-08 13:14:48 KST",
+    "verified_at": "2026-12-09 09:01:40 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
