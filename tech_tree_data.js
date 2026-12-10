@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-09 09:01:30 KST",
+  "last_updated": "2026-12-10 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-09 09:01:30 KST",
+    "executed_at": "2026-12-10 09:00:02 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 26,
-    "rise_count": 35,
+    "new_count": 28,
+    "rise_count": 33,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2688,8 +2688,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 110,
         "stored_articles": 110,
         "total_companies": 43,
-        "new_count": 9,
-        "rise_count": 8,
+        "new_count": 10,
+        "rise_count": 7,
         "leader_count": 26,
         "new_rise_names": [
           "Entegris",
@@ -2851,8 +2851,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 53,
         "stored_articles": 53,
         "total_companies": 17,
-        "new_count": 2,
-        "rise_count": 3,
+        "new_count": 3,
+        "rise_count": 2,
         "leader_count": 12,
         "new_rise_names": [
           "Iridium Communications",
@@ -4089,7 +4089,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CMP_CLEANING_MATERIALS",
       "name_ko": "초평탄화(CMP) · 세정 · 첨단 소재 (슬러리 · PR · 전구체)",
       "evolution_note": "하이브리드 본딩·GAA·BSPDN 공정에서 옹스트롬(Å) 단위 표면 거칠기 제어용 초평탄화(CMP) 슬러리/패드, 초순수 세정, EUV 포토레지스트(PR)·고순도 전구체 국산화 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-994F44A967",
@@ -4456,7 +4456,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -4507,7 +4507,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CUSTOM_ASIC_CXL",
       "name_ko": "커스텀 AI 칩(ASIC) · 차세대 메모리 확장 (CXL · 베이스다이)",
       "evolution_note": "범용 GPU 독점 → 빅테크 자체 AI 가속기(Custom ASIC) 및 HBM4 파운드리 커스텀 로직 베이스다이·CXL(Compute Express Link)/PCIe Gen6 리타이머·고속 IP 병목 이동",
-      "article_count_30d": 11,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-CC5340B56B",
@@ -4993,7 +4993,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 17,
+      "article_count_30d": 16,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5304,10 +5304,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "비상장",
           "branch_id": "POWER_SEMI_SIC_GAN",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5419,7 +5419,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_TRANSCEIVER_16T",
       "name_ko": "초고속 광트랜시버 (800G → 1.6T · 3.2T)",
       "evolution_note": "400G/800G 플러그형 모듈 → 차세대 AI 클러스터(Blackwell/Rubin) 스위치 연결용 1.6T/3.2T 광트랜시버 및 저전력 LPO(Linear Pluggable Optics) 병목",
-      "article_count_30d": 10,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-F89101BA79",
@@ -7528,7 +7528,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DC_800V_UPS_BUSDUCT",
       "name_ko": "데이터센터 내부 배전 · 800V DC · UPS (SST · 부스덕트)",
       "evolution_note": "랙당 10~30kW 교류 배전 → AI GPU 랙당 100~600kW 초고밀도 전력 공급을 위한 대용량 부스덕트(Busduct), 모듈형 UPS, ±400V/800V DC 배전·반도체변압기(SST) 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-FBC0CA1312",
@@ -7642,7 +7642,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 6,
-          "count_30d": 6,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9826,7 +9826,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LFP_NA_AI_ESS",
       "name_ko": "LFP · 나트륨이온 · AI용 ESS 배터리",
       "evolution_note": "전기차 단일 수요 → AI 데이터센터·태양광 연계 그리드용 대용량 장주기 LFP ESS 컨테이너 및 극저온·초저가 나트륨이온(Na-ion)/LMFP 전환 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-E6F693328B",
@@ -9977,7 +9977,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -14094,7 +14094,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LEO_CONSTELLATION_REUSABLE_LAUNCH",
       "name_ko": "저궤도(LEO) 위성 군집 · 재사용 발사체 인프라",
       "evolution_note": "정지궤도(GEO) 고지연 위성 → 수천~수만 기 저궤도(LEO) 통신·초소형 SAR 감시 위성 대량 양산 및 kg당 발사 단가를 낮추는 재사용 메탄/고체 로켓 병목",
-      "article_count_30d": 20,
+      "article_count_30d": 19,
       "recent_articles": [
         {
           "article_id": "ART-7A8FF09212",
@@ -14516,10 +14516,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "462350",
           "category_id": "SPACE_COMM",
           "branch_id": "LEO_CONSTELLATION_REUSABLE_LAUNCH",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-09 09:01:40 KST",
+  "last_r44_verified_at": "2026-12-10 09:00:02 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-09 09:01:40 KST",
+    "verified_at": "2026-12-10 09:00:02 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
