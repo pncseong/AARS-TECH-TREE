@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-10 09:00:02 KST",
+  "last_updated": "2026-12-11 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-10 09:00:02 KST",
+    "executed_at": "2026-12-11 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 28,
-    "rise_count": 33,
+    "new_count": 29,
+    "rise_count": 32,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2872,8 +2872,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 69,
         "stored_articles": 69,
         "total_companies": 17,
-        "new_count": 2,
-        "rise_count": 3,
+        "new_count": 3,
+        "rise_count": 2,
         "leader_count": 12,
         "new_rise_names": [
           "Bluefors",
@@ -6632,7 +6632,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ULTRA_HIGH_VOLTAGE_TRANSFORMER",
       "name_ko": "초고압 변압기 · 차단기 (송전 인프라 교체·증설)",
       "evolution_note": "북미 30~40년 노후 전력망 교체 + AI 데이터센터/리쇼어링 전력 급증 → 345kV~765kV 초고압 변압기·GIS 차단기 및 방향성 전기강판(GOES) 3~5년 리드타임 병목",
-      "article_count_30d": 24,
+      "article_count_30d": 22,
       "recent_articles": [
         {
           "article_id": "ART-EA376DE376",
@@ -7003,7 +7003,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 6,
-          "count_30d": 5,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9102,7 +9102,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HIGH_EFFICIENCY_CHILLER_HYBRID",
       "name_ko": "고효율 칠러 · 공랭 하이브리드 · 폐열 회수",
       "evolution_note": "내부 액체냉각 열을 외부 대기권으로 최종 방출하는 2차 루프 병목 → 무급유 자기베어링 터보 냉동기(Chiller), 프리쿨링(Free Cooling) 공랭 하이브리드, 폐열 회수 히트펌프 급증",
-      "article_count_30d": 7,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-303C17B868",
@@ -9323,7 +9323,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 7,
-          "count_30d": 5,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10152,7 +10152,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DRY_ELECTRODE_4680_EQUIP",
       "name_ko": "차세대 제조 공정 · 장비 (건식전극 · 46파이 · 레이저 공정)",
       "evolution_note": "NMP 용매 습식 코팅·건조로 → 무용매 건식전극(Dry Coating) 캘린더링, 46파이(4680) 탭리스(Tabless) 레이저 노칭/용접·조립 장비 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-EE73B2956C",
@@ -10269,7 +10269,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 7,
-          "count_30d": 7,
+          "count_30d": 5,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12296,7 +12296,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MEDICAL_DEFENSE_SPECIAL_ROBOT",
       "name_ko": "의료 · 수술 · 국방 · 특수 환경 로봇",
       "evolution_note": "개복·수동 복강경 → 촉각 피드백·AI 영상 유도 최소침습 수술로봇(단일공·원격수술) 및 무인 전투·방산 4족/궤도 로봇 상용화 병목",
-      "article_count_30d": 20,
+      "article_count_30d": 19,
       "recent_articles": [
         {
           "article_id": "ART-6B0FA5AC39",
@@ -12725,7 +12725,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 9,
-          "count_30d": 9,
+          "count_30d": 8,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12843,7 +12843,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "EDGE_AI_NPU_IP",
       "name_ko": "엣지 AI 칩 · 저전력 NPU (모바일 · PC · IoT SoC)",
       "evolution_note": "클라우드 추론 비용·지연 한계 → 40~100 TOPS급 초저전력 온디바이스 NPU 아키텍처, Arm v9 코어 IP, 고대역폭 저전력 메모리(LPDDR5X/LPCAMM2) 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-B82C570946",
@@ -13127,7 +13127,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -14670,7 +14670,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_DEVICE_NTN",
       "name_ko": "스마트폰 직접 통신 (D2D · NTN)",
       "evolution_note": "별도 대형 위성전화기 → 우주에 거대 위상배열 안테나 위성을 띄워 일반 미개조 스마트폰과 직접 5G/LTE 음성·데이터를 연결하는 D2D(Direct-to-Device)·비지상망(NTN) 병목",
-      "article_count_30d": 18,
+      "article_count_30d": 17,
       "recent_articles": [
         {
           "article_id": "ART-7CD054679A",
@@ -15020,7 +15020,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16093,7 +16093,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "QUANTUM_ERROR_CORRECTION_SW",
       "name_ko": "양자 오류 정정(QEC) · 양자 알고리즘/SW",
       "evolution_note": "물리 큐비트 개수 홍보 → 수백~수천 개 물리 큐비트를 묶어 오류 없는 '논리 큐비트(Logical Qubit)'를 만드는 표면 코드/qLDPC 실시간 디코딩 및 GPU-QPU 하이브리드 SW 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-91BEADCDC0",
@@ -16242,10 +16242,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "비상장 (모회사: Honeywell HON)",
           "category_id": "QUANTUM",
           "branch_id": "QUANTUM_ERROR_CORRECTION_SW",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-10 09:00:02 KST",
+  "last_r44_verified_at": "2026-12-11 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-10 09:00:02 KST",
+    "verified_at": "2026-12-11 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
