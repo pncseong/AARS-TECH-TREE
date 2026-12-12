@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-11 09:00:03 KST",
+  "last_updated": "2026-12-12 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-11 09:00:03 KST",
+    "executed_at": "2026-12-12 09:00:02 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -6223,7 +6223,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HOLLOW_CORE_FIBER_CABLE",
       "name_ko": "차세대 광섬유 · 케이블 (중공코어 HCF · 초고밀도 광케이블)",
       "evolution_note": "일반 실리카 유리 광섬유 → 공기 코어로 빛의 속도를 47% 높이고 지연을 30% 줄이는 중공코어 광섬유(HCF) 및 AI 데이터센터 초고밀도 리본 광케이블 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-90C8D2E618",
@@ -6302,7 +6302,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10961,7 +10961,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "PHYSICAL_AI_VLA_MODEL",
       "name_ko": "피지컬 AI 두뇌 · 모델 (VLA · 월드모델 · 시뮬레이션)",
       "evolution_note": "규칙 기반 코딩 제어 → 시각·언어·행동 통합(VLA) 로봇 파운데이션 모델 및 물리 엔진 합성 데이터 시뮬레이션(Sim-to-Real) 학습 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-88887C77C5",
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-11 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-12 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-11 09:00:03 KST",
+    "verified_at": "2026-12-12 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
