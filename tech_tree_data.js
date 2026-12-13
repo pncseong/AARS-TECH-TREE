@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-12 09:00:02 KST",
+  "last_updated": "2026-12-13 11:32:45 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-12 09:00:02 KST",
+    "executed_at": "2026-12-13 11:32:45 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -3380,7 +3380,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GLASS_SUBSTRATE",
       "name_ko": "유리기판 · 차세대 패키징 소재 (TGV · 인터포저 · 언더필)",
       "evolution_note": "유기(플라스틱) FC-BGA 대면적 휨(Warpage)·신호손실 한계 → 유리기판(Glass Core) 전환 및 TGV(유리관통전극) 레이저 가공·습식 식각·도금·싱귤레이션 병목 부상",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-7D3799DE54",
@@ -3627,7 +3627,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -3733,7 +3733,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 16,
+      "article_count_30d": 15,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5264,7 +5264,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8570,7 +8570,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_CHIP_LIQUID_COOLING",
       "name_ko": "직접 칩 액체냉각 (DLC) (콜드플레이트 · 퀵디스커넥트)",
       "evolution_note": "공랭식 히트싱크 한계(칩 TDP 1,000W 돌파) → GPU/CPU 다이 위 미세유로 콜드플레이트(Cold Plate)와 누수 제로 퀵디스커넥트(UQD) 커플링 조달 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-1342CDE05C",
@@ -8745,7 +8745,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CDU_HEAT_EXCHANGER_MANIFOLD",
       "name_ko": "냉각 분배 장치(CDU) · 열교환기 · 펌프/매니폴드",
       "evolution_note": "단일 서버 냉각 → 랙·열(Row) 단위 유량·압력·온도를 정밀 제어하는 1MW+급 냉각분배장치(CDU: Liquid-to-Liquid) 및 판형 열교환기·고신뢰성 순환펌프 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-8629C71638",
@@ -8816,7 +8816,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10152,7 +10152,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DRY_ELECTRODE_4680_EQUIP",
       "name_ko": "차세대 제조 공정 · 장비 (건식전극 · 46파이 · 레이저 공정)",
       "evolution_note": "NMP 용매 습식 코팅·건조로 → 무용매 건식전극(Dry Coating) 캘린더링, 46파이(4680) 탭리스(Tabless) 레이저 노칭/용접·조립 장비 병목",
-      "article_count_30d": 9,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-EE73B2956C",
@@ -10269,7 +10269,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 7,
-          "count_30d": 5,
+          "count_30d": 4,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11953,7 +11953,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MANUFACTURING_LOGISTICS_HUMANOID",
       "name_ko": "제조 · 물류 현장 자동화 (휴머노이드 투입 · AMR · 협동로봇)",
       "evolution_note": "안전펜스 내 고정형 산업로봇 → 완성차·물류 라인에 직접 투입되는 2족/모바일 휴머노이드, 자율주행 물류로봇(AMR), 고가반하중 협동로봇 병목",
-      "article_count_30d": 14,
+      "article_count_30d": 13,
       "recent_articles": [
         {
           "article_id": "ART-F4DEBFBA41",
@@ -12086,7 +12086,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -13488,7 +13488,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "AI_PC_SMARTPHONE_GLASSES",
       "name_ko": "AI PC · AI 스마트폰 · 차세대 웨어러블 (AI 글래스 · XR)",
       "evolution_note": "터치스크린 중심 폼팩터 → 멀티모달 AI 에이전트 상시 호출용 고성능 MEMS 마이크·폴디드줌 카메라·방열 베이퍼챔버 및 초경량 AR 스마트글래스(Micro-OLED/광학계) 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-C4EB738473",
@@ -14670,7 +14670,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_DEVICE_NTN",
       "name_ko": "스마트폰 직접 통신 (D2D · NTN)",
       "evolution_note": "별도 대형 위성전화기 → 우주에 거대 위상배열 안테나 위성을 띄워 일반 미개조 스마트폰과 직접 5G/LTE 음성·데이터를 연결하는 D2D(Direct-to-Device)·비지상망(NTN) 병목",
-      "article_count_30d": 17,
+      "article_count_30d": 15,
       "recent_articles": [
         {
           "article_id": "ART-7CD054679A",
@@ -14827,7 +14827,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 12,
-          "count_30d": 12,
+          "count_30d": 11,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -14969,7 +14969,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-12 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-13 11:32:45 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-12 09:00:03 KST",
+    "verified_at": "2026-12-13 11:32:45 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
