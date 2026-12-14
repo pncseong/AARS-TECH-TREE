@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-13 11:32:45 KST",
+  "last_updated": "2026-12-14 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-13 11:32:45 KST",
+    "executed_at": "2026-12-14 09:00:02 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 29,
-    "rise_count": 32,
+    "new_count": 30,
+    "rise_count": 31,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2786,8 +2786,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 81,
         "stored_articles": 81,
         "total_companies": 24,
-        "new_count": 1,
-        "rise_count": 8,
+        "new_count": 2,
+        "rise_count": 7,
         "leader_count": 15,
         "new_rise_names": [
           "Fluence Energy",
@@ -4507,7 +4507,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CUSTOM_ASIC_CXL",
       "name_ko": "커스텀 AI 칩(ASIC) · 차세대 메모리 확장 (CXL · 베이스다이)",
       "evolution_note": "범용 GPU 독점 → 빅테크 자체 AI 가속기(Custom ASIC) 및 HBM4 파운드리 커스텀 로직 베이스다이·CXL(Compute Express Link)/PCIe Gen6 리타이머·고속 IP 병목 이동",
-      "article_count_30d": 10,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-CC5340B56B",
@@ -4921,7 +4921,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 15,
+      "article_count_30d": 13,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5264,7 +5264,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5307,7 +5307,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7188,7 +7188,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HVDC_SUBSEA_CABLE",
       "name_ko": "HVDC · 해저케이블 (초고압 직류송전 · 턴키)",
       "evolution_note": "교류(AC) 장거리 송전 손실 한계 → 해상풍력 단지·대륙 간 전력망 연결용 525kV 초고압 직류송전(HVDC) 해저·지중케이블 및 포설선(CLV) 턴키 공급 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-DE871AEBD6",
@@ -7491,10 +7491,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "NEX.PA",
           "category_id": "POWER_GRID",
           "branch_id": "HVDC_SUBSEA_CABLE",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8570,7 +8570,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_CHIP_LIQUID_COOLING",
       "name_ko": "직접 칩 액체냉각 (DLC) (콜드플레이트 · 퀵디스커넥트)",
       "evolution_note": "공랭식 히트싱크 한계(칩 TDP 1,000W 돌파) → GPU/CPU 다이 위 미세유로 콜드플레이트(Cold Plate)와 누수 제로 퀵디스커넥트(UQD) 커플링 조달 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-1342CDE05C",
@@ -8745,7 +8745,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CDU_HEAT_EXCHANGER_MANIFOLD",
       "name_ko": "냉각 분배 장치(CDU) · 열교환기 · 펌프/매니폴드",
       "evolution_note": "단일 서버 냉각 → 랙·열(Row) 단위 유량·압력·온도를 정밀 제어하는 1MW+급 냉각분배장치(CDU: Liquid-to-Liquid) 및 판형 열교환기·고신뢰성 순환펌프 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 1,
       "recent_articles": [
         {
           "article_id": "ART-8629C71638",
@@ -8816,7 +8816,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8859,7 +8859,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15308,7 +15308,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "QPU_PROCESSOR_HARDWARE",
       "name_ko": "양자 프로세서(QPU) 하드웨어 (초전도 · 이온트랩 · 중성원자 · 광자)",
       "evolution_note": "노이즈 많은 NISQ 물리 큐비트 경쟁 → 높은 게이트 충실도(99.9%+)와 칩 간 모듈형 인터커넥트를 갖춘 초전도·이온트랩·중성원자 QPU 스케일업 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-D7CC0F0236",
@@ -15536,7 +15536,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-13 11:32:45 KST",
+  "last_r44_verified_at": "2026-12-14 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-13 11:32:45 KST",
+    "verified_at": "2026-12-14 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
