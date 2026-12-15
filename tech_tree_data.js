@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-14 09:00:02 KST",
+  "last_updated": "2026-12-15 09:10:23 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-14 09:00:02 KST",
+    "executed_at": "2026-12-15 09:10:23 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -9826,7 +9826,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LFP_NA_AI_ESS",
       "name_ko": "LFP · 나트륨이온 · AI용 ESS 배터리",
       "evolution_note": "전기차 단일 수요 → AI 데이터센터·태양광 연계 그리드용 대용량 장주기 LFP ESS 컨테이너 및 극저온·초저가 나트륨이온(Na-ion)/LMFP 전환 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-E6F693328B",
@@ -9977,7 +9977,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-14 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-15 09:10:23 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-14 09:00:03 KST",
+    "verified_at": "2026-12-15 09:10:23 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
