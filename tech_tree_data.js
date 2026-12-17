@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-16 09:16:45 KST",
+  "last_updated": "2026-12-17 09:14:57 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-16 09:16:45 KST",
+    "executed_at": "2026-12-17 09:14:57 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -3380,7 +3380,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GLASS_SUBSTRATE",
       "name_ko": "유리기판 · 차세대 패키징 소재 (TGV · 인터포저 · 언더필)",
       "evolution_note": "유기(플라스틱) FC-BGA 대면적 휨(Warpage)·신호손실 한계 → 유리기판(Glass Core) 전환 및 TGV(유리관통전극) 레이저 가공·습식 식각·도금·싱귤레이션 병목 부상",
-      "article_count_30d": 11,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-7D3799DE54",
@@ -6386,7 +6386,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_CIRCUIT_SWITCH_DCI",
       "name_ko": "광회로교환기(OCS) · 데이터센터 간 광연결(DCI)",
       "evolution_note": "전기 패킷 스위치(O-E-O 변환 발열) + 단일 DC 전력 한계 → MEMS 거울로 빛을 직접 스위칭하는 광회로교환기(OCS) 및 멀티 데이터센터 간 코히어런트 광전송(DCI) 병목",
-      "article_count_30d": 8,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-18899FEB39",
@@ -6479,7 +6479,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 9,
-          "count_30d": 7,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6632,7 +6632,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ULTRA_HIGH_VOLTAGE_TRANSFORMER",
       "name_ko": "초고압 변압기 · 차단기 (송전 인프라 교체·증설)",
       "evolution_note": "북미 30~40년 노후 전력망 교체 + AI 데이터센터/리쇼어링 전력 급증 → 345kV~765kV 초고압 변압기·GIS 차단기 및 방향성 전기강판(GOES) 3~5년 리드타임 병목",
-      "article_count_30d": 22,
+      "article_count_30d": 20,
       "recent_articles": [
         {
           "article_id": "ART-EA376DE376",
@@ -6904,7 +6904,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 10,
-          "count_30d": 10,
+          "count_30d": 9,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7122,7 +7122,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 6,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8745,7 +8745,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CDU_HEAT_EXCHANGER_MANIFOLD",
       "name_ko": "냉각 분배 장치(CDU) · 열교환기 · 펌프/매니폴드",
       "evolution_note": "단일 서버 냉각 → 랙·열(Row) 단위 유량·압력·온도를 정밀 제어하는 1MW+급 냉각분배장치(CDU: Liquid-to-Liquid) 및 판형 열교환기·고신뢰성 순환펌프 병목",
-      "article_count_30d": 1,
+      "article_count_30d": 0,
       "recent_articles": [
         {
           "article_id": "ART-8629C71638",
@@ -8816,7 +8816,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8912,7 +8912,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "IMMERSION_COOLING_DIELECTRIC_FLUID",
       "name_ko": "액침 냉각 (Immersion Cooling) · 특수 절연유",
       "evolution_note": "수냉 배관 복잡성·전력사용효율(PUE 1.4) 한계 → 서버 전체를 비전도성 특수 불소계/합성 탄화수소 절연유 수조에 담그는 단상/2상 액침냉각(PUE 1.05 이하) 및 친환경 냉각유 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-C84E0EDDAB",
@@ -8989,7 +8989,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9612,7 +9612,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CATHODE_ANODE_INNOVATION",
       "name_ko": "핵심 양극재 · 음극재 혁신 (실리콘음극재 · 하이니켈 · 단결정)",
       "evolution_note": "흑연 음극·다결정 NCM → 급속충전용 실리콘음극재(SiOx/Si-C) 첨가율 확대 및 수명·안정성 강화 단결정 하이니켈·미드니켈 고전압 양극재 전환 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-FEE9F669BD",
@@ -9689,7 +9689,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11598,7 +11598,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ROBOT_LIGHTWEIGHT_PEEK_BATTERY",
       "name_ko": "로봇 전용 경량화 · 전원 · 열관리 (PEEK · 고출력 셀)",
       "evolution_note": "무거운 금속 프레임·저출력 배터리 → 휴머노이드 구동 시간(2시간→8시간) 연장을 위한 슈퍼엔지니어링 플라스틱(PEEK)/탄소섬유 경량화 및 고출력 원통형 셀 병목",
-      "article_count_30d": 10,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-6330622DB7",
@@ -11771,7 +11771,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 9,
+          "count_30d": 8,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-16 09:16:45 KST",
+  "last_r44_verified_at": "2026-12-17 09:14:59 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-16 09:16:45 KST",
+    "verified_at": "2026-12-17 09:14:59 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
