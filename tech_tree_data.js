@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-17 09:14:57 KST",
+  "last_updated": "2026-12-18 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-17 09:14:57 KST",
+    "executed_at": "2026-12-18 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -6386,7 +6386,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_CIRCUIT_SWITCH_DCI",
       "name_ko": "광회로교환기(OCS) · 데이터센터 간 광연결(DCI)",
       "evolution_note": "전기 패킷 스위치(O-E-O 변환 발열) + 단일 DC 전력 한계 → MEMS 거울로 빛을 직접 스위칭하는 광회로교환기(OCS) 및 멀티 데이터센터 간 코히어런트 광전송(DCI) 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-18899FEB39",
@@ -6479,7 +6479,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 9,
-          "count_30d": 6,
+          "count_30d": 5,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7188,7 +7188,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HVDC_SUBSEA_CABLE",
       "name_ko": "HVDC · 해저케이블 (초고압 직류송전 · 턴키)",
       "evolution_note": "교류(AC) 장거리 송전 손실 한계 → 해상풍력 단지·대륙 간 전력망 연결용 525kV 초고압 직류송전(HVDC) 해저·지중케이블 및 포설선(CLV) 턴키 공급 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-DE871AEBD6",
@@ -7426,7 +7426,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 6,
-          "count_30d": 6,
+          "count_30d": 5,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8912,7 +8912,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "IMMERSION_COOLING_DIELECTRIC_FLUID",
       "name_ko": "액침 냉각 (Immersion Cooling) · 특수 절연유",
       "evolution_note": "수냉 배관 복잡성·전력사용효율(PUE 1.4) 한계 → 서버 전체를 비전도성 특수 불소계/합성 탄화수소 절연유 수조에 담그는 단상/2상 액침냉각(PUE 1.05 이하) 및 친환경 냉각유 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-C84E0EDDAB",
@@ -11953,7 +11953,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MANUFACTURING_LOGISTICS_HUMANOID",
       "name_ko": "제조 · 물류 현장 자동화 (휴머노이드 투입 · AMR · 협동로봇)",
       "evolution_note": "안전펜스 내 고정형 산업로봇 → 완성차·물류 라인에 직접 투입되는 2족/모바일 휴머노이드, 자율주행 물류로봇(AMR), 고가반하중 협동로봇 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-F4DEBFBA41",
@@ -12270,7 +12270,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-17 09:14:59 KST",
+  "last_r44_verified_at": "2026-12-18 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-17 09:14:59 KST",
+    "verified_at": "2026-12-18 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
