@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-18 09:00:03 KST",
+  "last_updated": "2026-12-19 09:00:02 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-18 09:00:03 KST",
+    "executed_at": "2026-12-19 09:00:02 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -2890,7 +2890,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HBM_BONDING",
       "name_ko": "첨단 본딩 장비 (TC본더 → 플럭스리스 → 하이브리드 본딩)",
       "evolution_note": "기존 TC본더(MR-MUF/TC-NCF) → 플럭스리스(Fluxless) 본딩 → 무범프 하이브리드 본딩(Cu-to-Cu Hybrid Bonding)으로 16단 이상 HBM4 적층 두께·방열 병목 이동",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-C6052BD9B2",
@@ -3175,7 +3175,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 5,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6386,7 +6386,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_CIRCUIT_SWITCH_DCI",
       "name_ko": "광회로교환기(OCS) · 데이터센터 간 광연결(DCI)",
       "evolution_note": "전기 패킷 스위치(O-E-O 변환 발열) + 단일 DC 전력 한계 → MEMS 거울로 빛을 직접 스위칭하는 광회로교환기(OCS) 및 멀티 데이터센터 간 코히어런트 광전송(DCI) 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-18899FEB39",
@@ -6479,7 +6479,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 9,
-          "count_30d": 5,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6632,7 +6632,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ULTRA_HIGH_VOLTAGE_TRANSFORMER",
       "name_ko": "초고압 변압기 · 차단기 (송전 인프라 교체·증설)",
       "evolution_note": "북미 30~40년 노후 전력망 교체 + AI 데이터센터/리쇼어링 전력 급증 → 345kV~765kV 초고압 변압기·GIS 차단기 및 방향성 전기강판(GOES) 3~5년 리드타임 병목",
-      "article_count_30d": 20,
+      "article_count_30d": 19,
       "recent_articles": [
         {
           "article_id": "ART-EA376DE376",
@@ -7003,7 +7003,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 6,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8289,7 +8289,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GRID_STABILITY_ESS_VPP",
       "name_ko": "계통 안정화 · 그리드 ESS · VPP (가상발전소 · 지능형 배전)",
       "evolution_note": "단방향 송전 → 재생에너지 출력 변동·주파수 붕괴를 막는 그리드 포밍(Grid-Forming) 인버터/PCS, 무효전력보상장치(STATCOM), AI 가상발전소(VPP) EMS 병목",
-      "article_count_30d": 10,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-ACA244A88F",
@@ -8444,7 +8444,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10152,7 +10152,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DRY_ELECTRODE_4680_EQUIP",
       "name_ko": "차세대 제조 공정 · 장비 (건식전극 · 46파이 · 레이저 공정)",
       "evolution_note": "NMP 용매 습식 코팅·건조로 → 무용매 건식전극(Dry Coating) 캘린더링, 46파이(4680) 탭리스(Tabless) 레이저 노칭/용접·조립 장비 병목",
-      "article_count_30d": 8,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-EE73B2956C",
@@ -10269,7 +10269,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 7,
-          "count_30d": 4,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-18 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-19 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-18 09:00:03 KST",
+    "verified_at": "2026-12-19 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
