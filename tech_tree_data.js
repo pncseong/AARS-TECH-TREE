@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-19 09:00:02 KST",
+  "last_updated": "2026-12-20 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-19 09:00:02 KST",
+    "executed_at": "2026-12-20 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 30,
-    "rise_count": 31,
+    "new_count": 31,
+    "rise_count": 30,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2688,8 +2688,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 110,
         "stored_articles": 110,
         "total_companies": 43,
-        "new_count": 10,
-        "rise_count": 7,
+        "new_count": 11,
+        "rise_count": 6,
         "leader_count": 26,
         "new_rise_names": [
           "Entegris",
@@ -4089,7 +4089,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CMP_CLEANING_MATERIALS",
       "name_ko": "초평탄화(CMP) · 세정 · 첨단 소재 (슬러리 · PR · 전구체)",
       "evolution_note": "하이브리드 본딩·GAA·BSPDN 공정에서 옹스트롬(Å) 단위 표면 거칠기 제어용 초평탄화(CMP) 슬러리/패드, 초순수 세정, EUV 포토레지스트(PR)·고순도 전구체 국산화 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-994F44A967",
@@ -4417,10 +4417,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "014680",
           "branch_id": "CMP_CLEANING_MATERIALS",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8570,7 +8570,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_CHIP_LIQUID_COOLING",
       "name_ko": "직접 칩 액체냉각 (DLC) (콜드플레이트 · 퀵디스커넥트)",
       "evolution_note": "공랭식 히트싱크 한계(칩 TDP 1,000W 돌파) → GPU/CPU 다이 위 미세유로 콜드플레이트(Cold Plate)와 누수 제로 퀵디스커넥트(UQD) 커플링 조달 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-1342CDE05C",
@@ -9826,7 +9826,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LFP_NA_AI_ESS",
       "name_ko": "LFP · 나트륨이온 · AI용 ESS 배터리",
       "evolution_note": "전기차 단일 수요 → AI 데이터센터·태양광 연계 그리드용 대용량 장주기 LFP ESS 컨테이너 및 극저온·초저가 나트륨이온(Na-ion)/LMFP 전환 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-E6F693328B",
@@ -10046,7 +10046,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 11,
-          "count_30d": 11,
+          "count_30d": 10,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11598,7 +11598,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ROBOT_LIGHTWEIGHT_PEEK_BATTERY",
       "name_ko": "로봇 전용 경량화 · 전원 · 열관리 (PEEK · 고출력 셀)",
       "evolution_note": "무거운 금속 프레임·저출력 배터리 → 휴머노이드 구동 시간(2시간→8시간) 연장을 위한 슈퍼엔지니어링 플라스틱(PEEK)/탄소섬유 경량화 및 고출력 원통형 셀 병목",
-      "article_count_30d": 9,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-6330622DB7",
@@ -11771,7 +11771,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 8,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12296,7 +12296,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MEDICAL_DEFENSE_SPECIAL_ROBOT",
       "name_ko": "의료 · 수술 · 국방 · 특수 환경 로봇",
       "evolution_note": "개복·수동 복강경 → 촉각 피드백·AI 영상 유도 최소침습 수술로봇(단일공·원격수술) 및 무인 전투·방산 4족/궤도 로봇 상용화 병목",
-      "article_count_30d": 19,
+      "article_count_30d": 18,
       "recent_articles": [
         {
           "article_id": "ART-6B0FA5AC39",
@@ -12509,7 +12509,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 11,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-19 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-20 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-19 09:00:03 KST",
+    "verified_at": "2026-12-20 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
