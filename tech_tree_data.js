@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-20 09:00:03 KST",
+  "last_updated": "2026-12-21 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-20 09:00:03 KST",
+    "executed_at": "2026-12-21 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -4507,7 +4507,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CUSTOM_ASIC_CXL",
       "name_ko": "커스텀 AI 칩(ASIC) · 차세대 메모리 확장 (CXL · 베이스다이)",
       "evolution_note": "범용 GPU 독점 → 빅테크 자체 AI 가속기(Custom ASIC) 및 HBM4 파운드리 커스텀 로직 베이스다이·CXL(Compute Express Link)/PCIe Gen6 리타이머·고속 IP 병목 이동",
-      "article_count_30d": 9,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-CC5340B56B",
@@ -4737,7 +4737,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10671,7 +10671,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "BATTERY_RECYCLING_MINERAL",
       "name_ko": "폐배터리 리사이클링 · 핵심 광물 정련 (블랙매스 · DLE)",
       "evolution_note": "단순 광산 채굴 → 폐배터리 스크랩 전처리(블랙매스)·고회수율 습식제련 및 염호 직접리튬추출(DLE)을 통한 친환경 IRA/CRMA 적격 원료 확보 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-35CAA4D051",
@@ -10887,7 +10887,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 7,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-20 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-21 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-20 09:00:03 KST",
+    "verified_at": "2026-12-21 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
