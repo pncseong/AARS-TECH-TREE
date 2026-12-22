@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-21 09:00:03 KST",
+  "last_updated": "2026-12-22 09:05:08 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-21 09:00:03 KST",
+    "executed_at": "2026-12-22 09:05:08 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -9397,7 +9397,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "SOLID_STATE_NEXT_CELL",
       "name_ko": "전고체 · 차세대 셀 (황화물계·산화물계·리튬메탈)",
       "evolution_note": "액체 전해질 리튬이온 한계 → 황화물계·산화물계 고체전해질 및 무음극/리튬메탈 음극 기반 900Wh/L급 전고체 셀 파일럿·등압가압(WIP) 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-33EC355B30",
@@ -9535,7 +9535,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-21 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-22 09:05:08 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-21 09:00:03 KST",
+    "verified_at": "2026-12-22 09:05:08 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
