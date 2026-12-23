@@ -2602,9 +2602,9 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-22 09:05:08 KST",
+  "last_updated": "2026-12-23 09:10:20 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-22 09:05:08 KST",
+    "executed_at": "2026-12-23 09:10:20 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
@@ -6223,7 +6223,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HOLLOW_CORE_FIBER_CABLE",
       "name_ko": "차세대 광섬유 · 케이블 (중공코어 HCF · 초고밀도 광케이블)",
       "evolution_note": "일반 실리카 유리 광섬유 → 공기 코어로 빛의 속도를 47% 높이고 지연을 30% 줄이는 중공코어 광섬유(HCF) 및 AI 데이터센터 초고밀도 리본 광케이블 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-90C8D2E618",
@@ -6329,7 +6329,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 5,
-          "count_30d": 5,
+          "count_30d": 4,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12843,7 +12843,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "EDGE_AI_NPU_IP",
       "name_ko": "엣지 AI 칩 · 저전력 NPU (모바일 · PC · IoT SoC)",
       "evolution_note": "클라우드 추론 비용·지연 한계 → 40~100 TOPS급 초저전력 온디바이스 NPU 아키텍처, Arm v9 코어 IP, 고대역폭 저전력 메모리(LPDDR5X/LPCAMM2) 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-B82C570946",
@@ -13127,7 +13127,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-22 09:05:08 KST",
+  "last_r44_verified_at": "2026-12-23 09:10:22 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-22 09:05:08 KST",
+    "verified_at": "2026-12-23 09:10:22 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
