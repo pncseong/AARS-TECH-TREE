@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-23 09:10:20 KST",
+  "last_updated": "2026-12-24 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-23 09:10:20 KST",
+    "executed_at": "2026-12-24 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 31,
-    "rise_count": 30,
+    "new_count": 33,
+    "rise_count": 28,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2688,8 +2688,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 110,
         "stored_articles": 110,
         "total_companies": 43,
-        "new_count": 11,
-        "rise_count": 6,
+        "new_count": 12,
+        "rise_count": 5,
         "leader_count": 26,
         "new_rise_names": [
           "Entegris",
@@ -2831,8 +2831,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 33,
         "stored_articles": 33,
         "total_companies": 16,
-        "new_count": 3,
-        "rise_count": 1,
+        "new_count": 4,
+        "rise_count": 0,
         "leader_count": 12,
         "new_rise_names": [
           "CoolIT Systems",
@@ -3380,7 +3380,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GLASS_SUBSTRATE",
       "name_ko": "유리기판 · 차세대 패키징 소재 (TGV · 인터포저 · 언더필)",
       "evolution_note": "유기(플라스틱) FC-BGA 대면적 휨(Warpage)·신호손실 한계 → 유리기판(Glass Core) 전환 및 TGV(유리관통전극) 레이저 가공·습식 식각·도금·싱귤레이션 병목 부상",
-      "article_count_30d": 10,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-7D3799DE54",
@@ -3560,7 +3560,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 6,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -3627,7 +3627,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -3758,10 +3758,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "204270",
           "branch_id": "GLASS_SUBSTRATE",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 13,
+      "article_count_30d": 12,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5264,7 +5264,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5866,7 +5866,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "SILICON_PHOTONICS_CPO",
       "name_ko": "실리콘 포토닉스 · CPO (광패키징 · 광엔진)",
       "evolution_note": "전면 패널 플러그형 광모듈 전력 한계 → 스위치/GPU 다이 옆에 실리콘 포토닉스 광엔진을 직접 패키징하는 CPO(Co-Packaged Optics) 및 파이버 정렬 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-BBAD1A20E3",
@@ -6037,7 +6037,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_LASER_EML_DSP",
       "name_ko": "핵심 광소자 · 광원 · DSP (EML · CW레이저 · 광변조기)",
       "evolution_note": "단거리 VCSEL → 레인당 200G 전송에 필수적인 전계흡수변조레이저(EML)·실리콘포토닉스용 연속파(CW) 레이저 다이오드 및 3나노 PAM4 광 DSP 쇼티지 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-26EEB0908D",
@@ -6130,7 +6130,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 5,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6386,7 +6386,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_CIRCUIT_SWITCH_DCI",
       "name_ko": "광회로교환기(OCS) · 데이터센터 간 광연결(DCI)",
       "evolution_note": "전기 패킷 스위치(O-E-O 변환 발열) + 단일 DC 전력 한계 → MEMS 거울로 빛을 직접 스위칭하는 광회로교환기(OCS) 및 멀티 데이터센터 간 코히어런트 광전송(DCI) 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-18899FEB39",
@@ -6479,7 +6479,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 9,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7188,7 +7188,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HVDC_SUBSEA_CABLE",
       "name_ko": "HVDC · 해저케이블 (초고압 직류송전 · 턴키)",
       "evolution_note": "교류(AC) 장거리 송전 손실 한계 → 해상풍력 단지·대륙 간 전력망 연결용 525kV 초고압 직류송전(HVDC) 해저·지중케이블 및 포설선(CLV) 턴키 공급 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-DE871AEBD6",
@@ -7348,7 +7348,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7426,7 +7426,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 6,
-          "count_30d": 5,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7528,7 +7528,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DC_800V_UPS_BUSDUCT",
       "name_ko": "데이터센터 내부 배전 · 800V DC · UPS (SST · 부스덕트)",
       "evolution_note": "랙당 10~30kW 교류 배전 → AI GPU 랙당 100~600kW 초고밀도 전력 공급을 위한 대용량 부스덕트(Busduct), 모듈형 UPS, ±400V/800V DC 배전·반도체변압기(SST) 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-FBC0CA1312",
@@ -7642,7 +7642,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 6,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8139,7 +8139,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 11,
-          "count_30d": 10,
+          "count_30d": 9,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9102,7 +9102,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HIGH_EFFICIENCY_CHILLER_HYBRID",
       "name_ko": "고효율 칠러 · 공랭 하이브리드 · 폐열 회수",
       "evolution_note": "내부 액체냉각 열을 외부 대기권으로 최종 방출하는 2차 루프 병목 → 무급유 자기베어링 터보 냉동기(Chiller), 프리쿨링(Free Cooling) 공랭 하이브리드, 폐열 회수 히트펌프 급증",
-      "article_count_30d": 5,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-303C17B868",
@@ -9320,10 +9320,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "JCI",
           "category_id": "DC_COOLING",
           "branch_id": "HIGH_EFFICIENCY_CHILLER_HYBRID",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 7,
-          "count_30d": 3,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9826,7 +9826,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LFP_NA_AI_ESS",
       "name_ko": "LFP · 나트륨이온 · AI용 ESS 배터리",
       "evolution_note": "전기차 단일 수요 → AI 데이터센터·태양광 연계 그리드용 대용량 장주기 LFP ESS 컨테이너 및 극저온·초저가 나트륨이온(Na-ion)/LMFP 전환 병목",
-      "article_count_30d": 10,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-E6F693328B",
@@ -10046,7 +10046,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 11,
-          "count_30d": 10,
+          "count_30d": 9,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12296,7 +12296,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MEDICAL_DEFENSE_SPECIAL_ROBOT",
       "name_ko": "의료 · 수술 · 국방 · 특수 환경 로봇",
       "evolution_note": "개복·수동 복강경 → 촉각 피드백·AI 영상 유도 최소침습 수술로봇(단일공·원격수술) 및 무인 전투·방산 4족/궤도 로봇 상용화 병목",
-      "article_count_30d": 18,
+      "article_count_30d": 17,
       "recent_articles": [
         {
           "article_id": "ART-6B0FA5AC39",
@@ -12817,7 +12817,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -14094,7 +14094,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "LEO_CONSTELLATION_REUSABLE_LAUNCH",
       "name_ko": "저궤도(LEO) 위성 군집 · 재사용 발사체 인프라",
       "evolution_note": "정지궤도(GEO) 고지연 위성 → 수천~수만 기 저궤도(LEO) 통신·초소형 SAR 감시 위성 대량 양산 및 kg당 발사 단가를 낮추는 재사용 메탄/고체 로켓 병목",
-      "article_count_30d": 19,
+      "article_count_30d": 16,
       "recent_articles": [
         {
           "article_id": "ART-7A8FF09212",
@@ -14291,7 +14291,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 11,
-          "count_30d": 11,
+          "count_30d": 10,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -14475,7 +14475,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15046,7 +15046,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GROUND_STATION_PHASED_ARRAY",
       "name_ko": "지상국(OGS) · 위상배열 안테나 단말",
       "evolution_note": "기계식 회전 파라볼라 안테나 → 시속 수만 km로 이동하는 저궤도 위성을 밀리초 단위로 전자식 빔포밍 추적하는 평판 위상배열(ESA) 안테나 및 RF GaN/BFIC 칩 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 9,
       "recent_articles": [
         {
           "article_id": "ART-8EFBA68B78",
@@ -15147,7 +15147,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 8,
-          "count_30d": 8,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15630,7 +15630,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CRYOGENIC_QUANTUM_CONTROL_EQUIP",
       "name_ko": "극저온 냉동기 · 양자 제어 소부장 (희석냉동기 · 극저온 케이블)",
       "evolution_note": "실험실 수작업 배선 → 초전도/실리콘스핀 큐비트를 절대영도(10~15mK)로 유지하는 대용량 희석냉동기(Dilution Refrigerator), 초전도 동축케이블, Cryo-CMOS RF 제어기 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-FA7E63F3C7",
@@ -15861,7 +15861,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16287,7 +16287,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POST_QUANTUM_CRYPTO_QKD",
       "name_ko": "양자 내성 암호(PQC) · 양자 암호 통신(QKD)",
       "evolution_note": "RSA/ECC 공개키 암호 해독 위협(HNDL) → 미국 NIST 표준 양자내성암호(PQC) 알고리즘이 내장된 보안칩/HSM·네트워크 전환 및 광통신 양자키분배(QKD)·양자난수생성기(QRNG) 병목",
-      "article_count_30d": 25,
+      "article_count_30d": 24,
       "recent_articles": [
         {
           "article_id": "ART-C3B6BDFC66",
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-23 09:10:22 KST",
+  "last_r44_verified_at": "2026-12-24 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-23 09:10:22 KST",
+    "verified_at": "2026-12-24 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
