@@ -2602,17 +2602,17 @@ window.AARS_TECH_TREE_CONFIG = {
 
 window.AARS_TECH_TREE_STATE = {
   "schema_version": "2.1.0",
-  "last_updated": "2026-12-24 09:00:03 KST",
+  "last_updated": "2026-12-25 09:00:03 KST",
   "last_run_receipt": {
-    "executed_at": "2026-12-24 09:00:03 KST",
+    "executed_at": "2026-12-25 09:00:03 KST",
     "active_categories_count": 9,
     "collected_total": 600,
     "collected_kr": 345,
     "collected_us": 255,
     "mapped_articles": 600,
     "total_tracked_companies": 207,
-    "new_count": 33,
-    "rise_count": 28,
+    "new_count": 36,
+    "rise_count": 25,
     "leader_count": 146,
     "newly_captured_names": [
       "Applied Optoelectronics",
@@ -2688,8 +2688,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 110,
         "stored_articles": 110,
         "total_companies": 43,
-        "new_count": 12,
-        "rise_count": 5,
+        "new_count": 14,
+        "rise_count": 3,
         "leader_count": 26,
         "new_rise_names": [
           "Entegris",
@@ -2786,8 +2786,8 @@ window.AARS_TECH_TREE_STATE = {
         "mapped_articles": 81,
         "stored_articles": 81,
         "total_companies": 24,
-        "new_count": 2,
-        "rise_count": 7,
+        "new_count": 3,
+        "rise_count": 6,
         "leader_count": 15,
         "new_rise_names": [
           "Fluence Energy",
@@ -2890,7 +2890,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HBM_BONDING",
       "name_ko": "첨단 본딩 장비 (TC본더 → 플럭스리스 → 하이브리드 본딩)",
       "evolution_note": "기존 TC본더(MR-MUF/TC-NCF) → 플럭스리스(Fluxless) 본딩 → 무범프 하이브리드 본딩(Cu-to-Cu Hybrid Bonding)으로 16단 이상 HBM4 적층 두께·방열 병목 이동",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-C6052BD9B2",
@@ -3832,7 +3832,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HBM_TEST_BASEDIE",
       "name_ko": "AI 칩·HBM 테스트 · 번인 · 소켓 (ATE · 핸들러 · 러버소켓)",
       "evolution_note": "웨이퍼 일괄 테스트 → 적층 전 다이 단위 KGD(Known Good Die) 큐브 프로버·고온 번인 테스터·초미세 피치 러버/포고 테스트 소켓 처리량 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-9B76B5CB36",
@@ -3982,7 +3982,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ADVANCED_FRONT_END",
       "name_ko": "차세대 전공정 장비 (GAA · BSPDN · ALD · 극저온 식각)",
       "evolution_note": "FinFET → 2나노 이하 GAA(Gate-All-Around) 나노시트·후면전력공급(BSPDN) 전환에 따른 원자층증착(ALD), 선택적/극저온 식각, High-NA EUV 노광 병목",
-      "article_count_30d": 2,
+      "article_count_30d": 1,
       "recent_articles": [
         {
           "article_id": "ART-3704D76865",
@@ -4089,7 +4089,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CMP_CLEANING_MATERIALS",
       "name_ko": "초평탄화(CMP) · 세정 · 첨단 소재 (슬러리 · PR · 전구체)",
       "evolution_note": "하이브리드 본딩·GAA·BSPDN 공정에서 옹스트롬(Å) 단위 표면 거칠기 제어용 초평탄화(CMP) 슬러리/패드, 초순수 세정, EUV 포토레지스트(PR)·고순도 전구체 국산화 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-994F44A967",
@@ -4297,10 +4297,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "281820",
           "branch_id": "CMP_CLEANING_MATERIALS",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 7,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -4507,7 +4507,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CUSTOM_ASIC_CXL",
       "name_ko": "커스텀 AI 칩(ASIC) · 차세대 메모리 확장 (CXL · 베이스다이)",
       "evolution_note": "범용 GPU 독점 → 빅테크 자체 AI 가속기(Custom ASIC) 및 HBM4 파운드리 커스텀 로직 베이스다이·CXL(Compute Express Link)/PCIe Gen6 리타이머·고속 IP 병목 이동",
-      "article_count_30d": 8,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-CC5340B56B",
@@ -4954,10 +4954,10 @@ window.AARS_TECH_TREE_STATE = {
           "market": "KR",
           "ticker": "253590",
           "branch_id": "CUSTOM_ASIC_CXL",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5020,7 +5020,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POWER_SEMI_SIC_GAN",
       "name_ko": "차세대 전력반도체 (SiC · GaN)",
       "evolution_note": "실리콘(Si) IGBT 한계 → AI 데이터센터 800V 고효율 전원(PSU) 및 전기차 800V 인버터용 탄화규소(SiC)·질화갈륨(GaN) 8인치 웨이퍼·트렌치 MOSFET 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-620DEF7E66",
@@ -5351,7 +5351,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 6,
-          "count_30d": 6,
+          "count_30d": 4,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5419,7 +5419,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "OPTICAL_TRANSCEIVER_16T",
       "name_ko": "초고속 광트랜시버 (800G → 1.6T · 3.2T)",
       "evolution_note": "400G/800G 플러그형 모듈 → 차세대 AI 클러스터(Blackwell/Rubin) 스위치 연결용 1.6T/3.2T 광트랜시버 및 저전력 LPO(Linear Pluggable Optics) 병목",
-      "article_count_30d": 9,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-F89101BA79",
@@ -5592,7 +5592,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -5808,7 +5808,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 5,
-          "count_30d": 5,
+          "count_30d": 4,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -6632,7 +6632,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ULTRA_HIGH_VOLTAGE_TRANSFORMER",
       "name_ko": "초고압 변압기 · 차단기 (송전 인프라 교체·증설)",
       "evolution_note": "북미 30~40년 노후 전력망 교체 + AI 데이터센터/리쇼어링 전력 급증 → 345kV~765kV 초고압 변압기·GIS 차단기 및 방향성 전기강판(GOES) 3~5년 리드타임 병목",
-      "article_count_30d": 19,
+      "article_count_30d": 14,
       "recent_articles": [
         {
           "article_id": "ART-EA376DE376",
@@ -6904,7 +6904,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 10,
-          "count_30d": 9,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7070,7 +7070,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7119,10 +7119,10 @@ window.AARS_TECH_TREE_STATE = {
           "ticker": "6501.T (모회사: Hitachi)",
           "category_id": "POWER_GRID",
           "branch_id": "ULTRA_HIGH_VOLTAGE_TRANSFORMER",
-          "status": "RISE",
+          "status": "NEW",
           "is_seed_leader": false,
           "count_total": 6,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7188,7 +7188,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "HVDC_SUBSEA_CABLE",
       "name_ko": "HVDC · 해저케이블 (초고압 직류송전 · 턴키)",
       "evolution_note": "교류(AC) 장거리 송전 손실 한계 → 해상풍력 단지·대륙 간 전력망 연결용 525kV 초고압 직류송전(HVDC) 해저·지중케이블 및 포설선(CLV) 턴키 공급 병목",
-      "article_count_30d": 8,
+      "article_count_30d": 7,
       "recent_articles": [
         {
           "article_id": "ART-DE871AEBD6",
@@ -7494,7 +7494,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 2,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -7707,7 +7707,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CLEAN_BASELOAD_SMR_TURBINE",
       "name_ko": "무탄소 기저전원 · SMR · 가스터빈 (연료전지 포함)",
       "evolution_note": "간헐적 재생에너지 한계 → 24시간 무중단 AI 데이터센터 직결용 소형모듈원전(SMR), 고효율 복합화력 가스터빈, 온사이트 고체산화물 연료전지(SOFC) 병목",
-      "article_count_30d": 25,
+      "article_count_30d": 24,
       "recent_articles": [
         {
           "article_id": "ART-D92C257B54",
@@ -8139,7 +8139,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 11,
-          "count_30d": 9,
+          "count_30d": 8,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8289,7 +8289,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GRID_STABILITY_ESS_VPP",
       "name_ko": "계통 안정화 · 그리드 ESS · VPP (가상발전소 · 지능형 배전)",
       "evolution_note": "단방향 송전 → 재생에너지 출력 변동·주파수 붕괴를 막는 그리드 포밍(Grid-Forming) 인버터/PCS, 무효전력보상장치(STATCOM), AI 가상발전소(VPP) EMS 병목",
-      "article_count_30d": 9,
+      "article_count_30d": 6,
       "recent_articles": [
         {
           "article_id": "ART-ACA244A88F",
@@ -8480,7 +8480,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 9,
-          "count_30d": 9,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -8570,7 +8570,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DIRECT_TO_CHIP_LIQUID_COOLING",
       "name_ko": "직접 칩 액체냉각 (DLC) (콜드플레이트 · 퀵디스커넥트)",
       "evolution_note": "공랭식 히트싱크 한계(칩 TDP 1,000W 돌파) → GPU/CPU 다이 위 미세유로 콜드플레이트(Cold Plate)와 누수 제로 퀵디스커넥트(UQD) 커플링 조달 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 3,
       "recent_articles": [
         {
           "article_id": "ART-1342CDE05C",
@@ -8719,7 +8719,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "NEW",
           "is_seed_leader": false,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9397,7 +9397,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "SOLID_STATE_NEXT_CELL",
       "name_ko": "전고체 · 차세대 셀 (황화물계·산화물계·리튬메탈)",
       "evolution_note": "액체 전해질 리튬이온 한계 → 황화물계·산화물계 고체전해질 및 무음극/리튬메탈 음극 기반 900Wh/L급 전고체 셀 파일럿·등압가압(WIP) 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-33EC355B30",
@@ -9482,7 +9482,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 2,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9535,7 +9535,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -9612,7 +9612,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CATHODE_ANODE_INNOVATION",
       "name_ko": "핵심 양극재 · 음극재 혁신 (실리콘음극재 · 하이니켈 · 단결정)",
       "evolution_note": "흑연 음극·다결정 NCM → 급속충전용 실리콘음극재(SiOx/Si-C) 첨가율 확대 및 수명·안정성 강화 단결정 하이니켈·미드니켈 고전압 양극재 전환 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 5,
       "recent_articles": [
         {
           "article_id": "ART-FEE9F669BD",
@@ -9768,7 +9768,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 5,
-          "count_30d": 4,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10152,7 +10152,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DRY_ELECTRODE_4680_EQUIP",
       "name_ko": "차세대 제조 공정 · 장비 (건식전극 · 46파이 · 레이저 공정)",
       "evolution_note": "NMP 용매 습식 코팅·건조로 → 무용매 건식전극(Dry Coating) 캘린더링, 46파이(4680) 탭리스(Tabless) 레이저 노칭/용접·조립 장비 병목",
-      "article_count_30d": 6,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-EE73B2956C",
@@ -10269,7 +10269,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 7,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10344,7 +10344,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10456,7 +10456,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ELECTROLYTE_SEPARATOR_CNT",
       "name_ko": "전해질 · 분리막 · 바인더/도전재 (CNT · 고체전해질)",
       "evolution_note": "카본블랙·범용 전해액 → 실리콘음극재 팽창 제어용 단일벽 탄소나노튜브(SWCNT) 도전재, 고수명 LiFSI 첨가제, 황화리튬(Li2S) 고체전해질 원료 병목",
-      "article_count_30d": 2,
+      "article_count_30d": 1,
       "recent_articles": [
         {
           "article_id": "ART-9F65208D70",
@@ -10485,7 +10485,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 2,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10671,7 +10671,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "BATTERY_RECYCLING_MINERAL",
       "name_ko": "폐배터리 리사이클링 · 핵심 광물 정련 (블랙매스 · DLE)",
       "evolution_note": "단순 광산 채굴 → 폐배터리 스크랩 전처리(블랙매스)·고회수율 습식제련 및 염호 직접리튬추출(DLE)을 통한 친환경 IRA/CRMA 적격 원료 확보 병목",
-      "article_count_30d": 2,
+      "article_count_30d": 1,
       "recent_articles": [
         {
           "article_id": "ART-35CAA4D051",
@@ -10772,7 +10772,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 2,
+          "count_30d": 1,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -10961,7 +10961,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "PHYSICAL_AI_VLA_MODEL",
       "name_ko": "피지컬 AI 두뇌 · 모델 (VLA · 월드모델 · 시뮬레이션)",
       "evolution_note": "규칙 기반 코딩 제어 → 시각·언어·행동 통합(VLA) 로봇 파운데이션 모델 및 물리 엔진 합성 데이터 시뮬레이션(Sim-to-Real) 학습 병목",
-      "article_count_30d": 5,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-88887C77C5",
@@ -11083,7 +11083,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "PRECISION_ACTUATOR_GEAR",
       "name_ko": "정밀 구동부 · 액추에이터 (감속기 · 서보모터 · 볼스크류)",
       "evolution_note": "유압식·일반 기어 → 휴머노이드 원가의 50%를 차지하는 초경량 하모닉 감속기, 유성 롤러 스크류(Planetary Roller Screw), 프레임리스 토크모터 양산 병목",
-      "article_count_30d": 2,
+      "article_count_30d": 1,
       "recent_articles": [
         {
           "article_id": "ART-930CDDD5E9",
@@ -11147,7 +11147,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11199,7 +11199,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "DEXTEROUS_HAND_GRIPPER",
       "name_ko": "로봇 핸드 · 정밀 그리퍼 (다자유도 손 · 텐던 구동)",
       "evolution_note": "단순 흡착·2핑거 그리퍼 → 인간 손 수준의 16~22자유도(DoF) 마이크로 리니어 액추에이터·텐던(와이어) 구동 정밀 로봇 핸드 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-D3D9651A3D",
@@ -11362,7 +11362,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 12,
-          "count_30d": 12,
+          "count_30d": 11,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11598,7 +11598,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "ROBOT_LIGHTWEIGHT_PEEK_BATTERY",
       "name_ko": "로봇 전용 경량화 · 전원 · 열관리 (PEEK · 고출력 셀)",
       "evolution_note": "무거운 금속 프레임·저출력 배터리 → 휴머노이드 구동 시간(2시간→8시간) 연장을 위한 슈퍼엔지니어링 플라스틱(PEEK)/탄소섬유 경량화 및 고출력 원통형 셀 병목",
-      "article_count_30d": 7,
+      "article_count_30d": 4,
       "recent_articles": [
         {
           "article_id": "ART-6330622DB7",
@@ -11771,7 +11771,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 15,
-          "count_30d": 6,
+          "count_30d": 3,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -11953,7 +11953,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "MANUFACTURING_LOGISTICS_HUMANOID",
       "name_ko": "제조 · 물류 현장 자동화 (휴머노이드 투입 · AMR · 협동로봇)",
       "evolution_note": "안전펜스 내 고정형 산업로봇 → 완성차·물류 라인에 직접 투입되는 2족/모바일 휴머노이드, 자율주행 물류로봇(AMR), 고가반하중 협동로봇 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 11,
       "recent_articles": [
         {
           "article_id": "ART-F4DEBFBA41",
@@ -12226,7 +12226,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 3,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -12843,7 +12843,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "EDGE_AI_NPU_IP",
       "name_ko": "엣지 AI 칩 · 저전력 NPU (모바일 · PC · IoT SoC)",
       "evolution_note": "클라우드 추론 비용·지연 한계 → 40~100 TOPS급 초저전력 온디바이스 NPU 아키텍처, Arm v9 코어 IP, 고대역폭 저전력 메모리(LPDDR5X/LPCAMM2) 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-B82C570946",
@@ -13002,7 +13002,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 11,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -13205,7 +13205,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "SLM_INFERENCE_OPTIMIZATION_SW",
       "name_ko": "경량 모델(sLM) · 추론 최적화 SW (양자화 · 온디바이스 OS)",
       "evolution_note": "수천억 파라미터 거대모델 → 기기 내 D램(8~16GB)에서 실시간 구동되는 1B~7B 경량 언어모델(sLM), INT4/FP4 양자화·프루닝 컴파일러, 에이전트 OS 병목",
-      "article_count_30d": 11,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-FE704BD284",
@@ -13324,7 +13324,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 1,
-          "count_30d": 1,
+          "count_30d": 0,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -13488,7 +13488,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "AI_PC_SMARTPHONE_GLASSES",
       "name_ko": "AI PC · AI 스마트폰 · 차세대 웨어러블 (AI 글래스 · XR)",
       "evolution_note": "터치스크린 중심 폼팩터 → 멀티모달 AI 에이전트 상시 호출용 고성능 MEMS 마이크·폴디드줌 카메라·방열 베이퍼챔버 및 초경량 AR 스마트글래스(Micro-OLED/광학계) 병목",
-      "article_count_30d": 3,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-C4EB738473",
@@ -13594,7 +13594,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "SDV_AUTONOMOUS_EDGE_SOC",
       "name_ko": "차량용 SDV · 자율주행 엣지 컴퓨팅 (IVI · ADAS SoC)",
       "evolution_note": "수십 개 분산형 ECU → 소프트웨어 정의 차량(SDV) 중앙 집중형 고성능 통합 SoC(콕핏+ADAS), 엔드투엔드(E2E) 자율주행 신경망 엣지 추론 칩 병목",
-      "article_count_30d": 15,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-9C9F8BCABF",
@@ -13938,7 +13938,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 14,
-          "count_30d": 14,
+          "count_30d": 9,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15046,7 +15046,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "GROUND_STATION_PHASED_ARRAY",
       "name_ko": "지상국(OGS) · 위상배열 안테나 단말",
       "evolution_note": "기계식 회전 파라볼라 안테나 → 시속 수만 km로 이동하는 저궤도 위성을 밀리초 단위로 전자식 빔포밍 추적하는 평판 위상배열(ESA) 안테나 및 RF GaN/BFIC 칩 병목",
-      "article_count_30d": 9,
+      "article_count_30d": 8,
       "recent_articles": [
         {
           "article_id": "ART-8EFBA68B78",
@@ -15147,7 +15147,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 8,
-          "count_30d": 6,
+          "count_30d": 5,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15308,7 +15308,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "QPU_PROCESSOR_HARDWARE",
       "name_ko": "양자 프로세서(QPU) 하드웨어 (초전도 · 이온트랩 · 중성원자 · 광자)",
       "evolution_note": "노이즈 많은 NISQ 물리 큐비트 경쟁 → 높은 게이트 충실도(99.9%+)와 칩 간 모듈형 인터커넥트를 갖춘 초전도·이온트랩·중성원자 QPU 스케일업 병목",
-      "article_count_30d": 12,
+      "article_count_30d": 10,
       "recent_articles": [
         {
           "article_id": "ART-D7CC0F0236",
@@ -15443,7 +15443,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 7,
-          "count_30d": 7,
+          "count_30d": 6,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15536,7 +15536,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "RISE",
           "is_seed_leader": false,
           "count_total": 4,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -15630,7 +15630,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "CRYOGENIC_QUANTUM_CONTROL_EQUIP",
       "name_ko": "극저온 냉동기 · 양자 제어 소부장 (희석냉동기 · 극저온 케이블)",
       "evolution_note": "실험실 수작업 배선 → 초전도/실리콘스핀 큐비트를 절대영도(10~15mK)로 유지하는 대용량 희석냉동기(Dilution Refrigerator), 초전도 동축케이블, Cryo-CMOS RF 제어기 병목",
-      "article_count_30d": 4,
+      "article_count_30d": 2,
       "recent_articles": [
         {
           "article_id": "ART-FA7E63F3C7",
@@ -15861,7 +15861,7 @@ window.AARS_TECH_TREE_STATE = {
           "status": "LEADER",
           "is_seed_leader": true,
           "count_total": 4,
-          "count_30d": 3,
+          "count_30d": 2,
           "first_seen": "2026-11-28",
           "last_seen": "2026-11-28",
           "r44_verified": true,
@@ -16287,7 +16287,7 @@ window.AARS_TECH_TREE_STATE = {
       "branch_id": "POST_QUANTUM_CRYPTO_QKD",
       "name_ko": "양자 내성 암호(PQC) · 양자 암호 통신(QKD)",
       "evolution_note": "RSA/ECC 공개키 암호 해독 위협(HNDL) → 미국 NIST 표준 양자내성암호(PQC) 알고리즘이 내장된 보안칩/HSM·네트워크 전환 및 광통신 양자키분배(QKD)·양자난수생성기(QRNG) 병목",
-      "article_count_30d": 24,
+      "article_count_30d": 22,
       "recent_articles": [
         {
           "article_id": "ART-C3B6BDFC66",
@@ -16598,9 +16598,9 @@ window.AARS_TECH_TREE_STATE = {
       }
     }
   },
-  "last_r44_verified_at": "2026-12-24 09:00:03 KST",
+  "last_r44_verified_at": "2026-12-25 09:00:03 KST",
   "last_r44_receipt": {
-    "verified_at": "2026-12-24 09:00:03 KST",
+    "verified_at": "2026-12-25 09:00:03 KST",
     "skipped_existing_verified": 61,
     "focus_batch_count": 0,
     "total_newly_verified": 0,
